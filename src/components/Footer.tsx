@@ -45,6 +45,24 @@ export default function Footer() {
             <a href={`mailto:${contact.email}`} className="transition-colors hover:text-fg">
               {contact.email}
             </a>
+            {contact.phone && (
+              <a href={`tel:${contact.phone.replace(/\s+/g, "")}`} className="transition-colors hover:text-fg">
+                {contact.phone}
+              </a>
+            )}
+            {contact.links
+              .filter((l) => l.url)
+              .map((l) => (
+                <a
+                  key={l.label}
+                  href={l.url}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="transition-colors hover:text-fg"
+                >
+                  {l.label}
+                </a>
+              ))}
           </div>
         </div>
 

@@ -52,6 +52,12 @@ export default function Header() {
         </nav>
 
         <div className="flex items-center gap-2">
+          <a
+            href="#contact"
+            className="hidden rounded-full bg-fg px-4 py-1.5 text-[12px] font-medium text-bg transition-opacity hover:opacity-85 sm:inline-flex"
+          >
+            {t(nav.cta)}
+          </a>
           {/* Real navigation to a real page, not a client-side swap — this is
               what makes /en/ a distinct, crawlable, indexable URL. */}
           <a

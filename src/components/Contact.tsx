@@ -17,12 +17,12 @@ function ContactRow({
   return (
     <a
       href={href}
-      className="group flex items-center justify-between gap-6 border-b border-line py-6 transition-colors hover:border-line-strong"
+      className="group flex flex-col gap-1.5 border-b border-line py-5 transition-colors hover:border-line-strong sm:flex-row sm:items-center sm:justify-between sm:gap-6 sm:py-6"
     >
       <span className="text-[12px] tracking-[0.1em] text-subtle">
         {label}
       </span>
-      <span className="flex items-center gap-3 font-display text-lg text-fg transition-colors group-hover:text-accent md:text-xl">
+      <span className="flex min-w-0 items-center gap-3 break-all font-display text-base text-fg transition-colors group-hover:text-accent sm:text-lg md:text-xl">
         {value}
         <svg
           width="13"
@@ -44,7 +44,8 @@ export default function Contact() {
   const links = contact.links.filter((l) => l.url);
 
   return (
-    <section id="contact" className="border-t border-line px-6 py-24 md:py-32">
+    <section id="contact" className="relative overflow-hidden border-t border-line px-6 py-24 md:py-32">
+      <div aria-hidden className="glow-sand pointer-events-none absolute inset-0 -z-10 opacity-70" />
       <div className="mx-auto max-w-6xl">
         <div className="grid gap-12 md:grid-cols-12 md:gap-16">
           <div className="md:col-span-5">
@@ -55,7 +56,7 @@ export default function Contact() {
             </Reveal>
 
             <Reveal delay={80}>
-              <p className="mt-6 max-w-md font-display text-2xl leading-snug font-normal text-fg md:text-[2rem]">
+              <p className="mt-6 max-w-lg font-display text-3xl leading-tight font-medium text-fg md:text-5xl">
                 {t(contact.heading)}
               </p>
             </Reveal>
@@ -67,15 +68,25 @@ export default function Contact() {
             </Reveal>
 
             <Reveal delay={160}>
-              <a
-                href={`mailto:${contact.email}`}
-                className="group mt-8 inline-flex items-center gap-2.5 rounded-full bg-fg px-6 py-3 text-[13px] font-medium text-bg transition-opacity hover:opacity-85"
-              >
-                {t(contact.ctaLabel)}
-                <svg width="14" height="14" viewBox="0 0 16 16" fill="none" className="transition-transform duration-300 group-hover:translate-x-0.5">
-                  <path d="M3 8h10M9 4l4 4-4 4" stroke="currentColor" strokeWidth="1.6" strokeLinecap="round" strokeLinejoin="round" />
-                </svg>
-              </a>
+              <div className="mt-8 flex flex-wrap items-center gap-3">
+                <a
+                  href={`mailto:${contact.email}`}
+                  className="group inline-flex items-center gap-2.5 rounded-full bg-fg px-6 py-3 text-[13px] font-medium text-bg transition-opacity hover:opacity-85"
+                >
+                  {t(contact.ctaLabel)}
+                  <svg width="14" height="14" viewBox="0 0 16 16" fill="none" className="transition-transform duration-300 group-hover:translate-x-0.5">
+                    <path d="M3 8h10M9 4l4 4-4 4" stroke="currentColor" strokeWidth="1.6" strokeLinecap="round" strokeLinejoin="round" />
+                  </svg>
+                </a>
+                <a
+                  href={contact.whatsapp}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="inline-flex items-center rounded-full border border-line px-6 py-3 text-[13px] font-medium text-muted transition-colors hover:border-line-strong hover:text-fg"
+                >
+                  {t({ ka: "მოგვწერეთ WhatsApp-ში", en: "Message us on WhatsApp" })}
+                </a>
+              </div>
             </Reveal>
           </div>
 
@@ -97,7 +108,7 @@ export default function Contact() {
                     href={`tel:${contact.phone.replace(/\s+/g, "")}`}
                   />
                 )}
-                <div className="flex items-center justify-between gap-6 border-b border-line py-6">
+                <div className="flex flex-col gap-1.5 border-b border-line py-5 sm:flex-row sm:items-center sm:justify-between sm:gap-6 sm:py-6">
                   <span className="text-[12px] tracking-[0.1em] text-subtle">
                     {t({ ka: "ადგილმდებარეობა", en: "Location" })}
                   </span>

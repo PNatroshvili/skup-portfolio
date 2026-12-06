@@ -31,19 +31,13 @@ export default function About() {
               </div>
             </Reveal>
 
-            <Reveal delay={160}>
-              <div className="mt-8 font-display text-sm text-fg">
-                <p className="font-medium">SKUP</p>
-                <p className="text-subtle">Tbilisi, Georgia</p>
-              </div>
-            </Reveal>
           </div>
         </div>
 
         <Reveal delay={100}>
           <div className="mt-20 border-t border-line pt-14 text-center">
             <p className="mx-auto max-w-2xl font-display text-2xl font-medium leading-snug text-fg md:text-3xl">
-              “{about.statement.heading}”
+              “{t(about.statement.heading)}”
             </p>
             <p className="mx-auto mt-4 max-w-md text-[14px] leading-relaxed text-muted">
               {t(about.statement.body)}

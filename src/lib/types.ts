@@ -4,7 +4,7 @@ export type LocalizedText = Record<Locale, string>;
 
 /** Keys map to the icon set in Services.tsx — kept out of content as JSX,
  * so content/site.json stays plain data with no markup or emoji in it. */
-export type ServiceIconKey = "web" | "apps" | "design" | "growth";
+export type ServiceIconKey = "web" | "shop" | "apps" | "design" | "growth";
 
 export interface ServiceItem {
   icon: ServiceIconKey;
@@ -23,6 +23,8 @@ export interface ProjectImages {
 export interface ProjectItem {
   name: string;
   image: ProjectImages | "";
+  /** Optional badge, e.g. "In progress". */
+  status?: LocalizedText;
   eyebrow: LocalizedText;
   description: LocalizedText;
   /** Optional case-study depth. Only set on a few flagship projects — Projects.tsx
@@ -54,6 +56,7 @@ export interface SiteContent {
   };
   nav: {
     brand: string;
+    cta: LocalizedText;
     links: {
       about: LocalizedText;
       services: LocalizedText;
@@ -62,10 +65,23 @@ export interface SiteContent {
     };
   };
   hero: {
+    eyebrow: LocalizedText;
     title: LocalizedText;
+    titleAccent: LocalizedText;
     subtitle: LocalizedText;
     ctaPrimary: LocalizedText;
     ctaSecondary: LocalizedText;
+    chips: LocalizedText[];
+  };
+  why: {
+    title: LocalizedText;
+    heading: LocalizedText;
+    items: { title: LocalizedText; description: LocalizedText }[];
+  };
+  faq: {
+    title: LocalizedText;
+    heading: LocalizedText;
+    items: { q: LocalizedText; a: LocalizedText }[];
   };
   about: {
     title: LocalizedText;
@@ -73,7 +89,7 @@ export interface SiteContent {
     /** Paragraphs joined with "\n\n"; rendered with whitespace-pre-line. */
     body: LocalizedText;
     statement: {
-      heading: string;
+      heading: LocalizedText;
       body: LocalizedText;
     };
   };
@@ -91,12 +107,6 @@ export interface SiteContent {
     title: LocalizedText;
     items: ProjectItem[];
   };
-  trust: {
-    title: LocalizedText;
-    heading: LocalizedText;
-    body: LocalizedText;
-    items: { name: string; url: string }[];
-  };
   contact: {
     title: LocalizedText;
     heading: LocalizedText;
@@ -105,6 +115,7 @@ export interface SiteContent {
     infoLabel: LocalizedText;
     email: string;
     phone?: string;
+    whatsapp: string;
     location: LocalizedText;
     links: ContactLink[];
     form: {

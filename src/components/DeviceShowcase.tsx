@@ -2,7 +2,7 @@ import type { ProjectImages } from "@/lib/types";
 
 const shadow = "shadow-[0_28px_60px_-24px_rgba(0,0,0,0.9)]";
 
-function Laptop({ src, alt }: { src: string; alt: string }) {
+export function Laptop({ src, alt }: { src: string; alt: string }) {
   return (
     <div className="w-full">
       <div className={`rounded-t-[10px] border border-white/12 bg-[#1b1b1e] p-[5px] ${shadow}`}>

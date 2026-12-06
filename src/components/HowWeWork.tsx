@@ -26,8 +26,9 @@ export default function HowWeWork() {
         <div className="mt-14 grid grid-cols-1 gap-x-8 gap-y-10 sm:grid-cols-2 lg:grid-cols-5">
           {work.steps.map((step, i) => (
             <Reveal key={i} delay={i * 60}>
-              <div className="border-t border-line pt-5">
-                <span className="font-display text-[13px] tabular-nums text-subtle">
+              <div className="relative border-t border-line pt-6">
+                <span aria-hidden className="absolute -top-[3px] left-0 h-[5px] w-[5px] rounded-full bg-accent" />
+                <span className="font-display text-[13px] tabular-nums text-accent">
                   {String(i + 1).padStart(2, "0")}
                 </span>
                 <h3 className="mt-3 font-display text-lg font-medium text-fg">

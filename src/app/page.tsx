@@ -4,7 +4,9 @@ import LoadingOverlay from "@/components/LoadingOverlay";
 import Header from "@/components/Header";
 import Hero from "@/components/Hero";
 import Projects from "@/components/Projects";
-import Trust from "@/components/Trust";
+import Marquee from "@/components/Marquee";
+import Why from "@/components/Why";
+import Faq from "@/components/Faq";
 import Services from "@/components/Services";
 import HowWeWork from "@/components/HowWeWork";
 import About from "@/components/About";
@@ -49,11 +51,13 @@ export default function Home() {
       <Header />
       <main className="flex-1">
         <Hero />
+        <Marquee />
         <Projects />
-        <Trust />
+        <Why />
         <Services />
         <HowWeWork />
         <About />
+        <Faq />
         <Contact />
       </main>
       <Footer />

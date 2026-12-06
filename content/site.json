@@ -1,158 +1,346 @@
 {
   "_readme": "ეს ფაილი მართავს მთელ საიტის კონტენტს. ყველა ტექსტური ველი არის ორენოვანი ობიექტი { \"ka\": \"...\", \"en\": \"...\" }. ცვლილების შემდეგ უბრალოდ git commit + push გააკეთეთ — საიტი ავტომატურად განახლდება (იხ. README.md).",
-
   "meta": {
-    "title": { "ka": "SKUP Studio — ვებსაიტის დამზადება, მობაილ და დესკტოპ აპლიკაციები", "en": "SKUP Studio — Web, Desktop & Mobile Development" },
+    "title": {
+      "ka": "SKUP Studio — ვებსაიტის დამზადება თბილისში, ონლაინ მაღაზიები და აპლიკაციები",
+      "en": "SKUP Studio — Website Development in Tbilisi, Online Stores & Apps"
+    },
     "description": {
-      "ka": "SKUP Studio — ვებსაიტის დამზადება, ონლაინ მაღაზიები, მობაილ და დესკტოპ აპლიკაციები, UI/UX დიზაინი და SEO ოპტიმიზაცია თბილისში. სწრაფი, თანამედროვე ციფრული პროდუქტები თქვენი ბიზნესისთვის.",
-      "en": "SKUP Studio — website development, online stores, mobile and desktop apps, UI/UX design and SEO optimization in Tbilisi, Georgia. Fast, modern digital products for your business."
+      "ka": "SKUP Studio ვებ სტუდიაა თბილისიდან: ვებსაიტების დამზადება, ონლაინ მაღაზიები, web და მობაილ აპლიკაციები, UI/UX დიზაინი და SEO. პირველი კონსულტაცია უფასოა.",
+      "en": "SKUP Studio is a web studio in Tbilisi, Georgia: website development, online stores, web and mobile apps, UI/UX design and SEO. The first consultation is free."
     },
     "keywords": {
-      "ka": ["ვებსაიტის დამზადება", "საიტის დამზადება თბილისი", "ვებ დეველოპერი საქართველო", "ვებ სტუდია თბილისი", "ვებგვერდის დამზადება", "მობაილ აპლიკაციის დამზადება", "დესკტოპ აპლიკაციის შექმნა", "ონლაინ მაღაზიის დამზადება", "UI UX დიზაინი", "SEO ოპტიმიზაცია საქართველო", "პროგრამისტი დამკვეთისთვის", "ვებ დეველოპმენტი"],
-      "en": ["website development Georgia", "web development Tbilisi", "web studio Tbilisi", "mobile app development Georgia", "desktop app development", "e-commerce website Georgia", "UI UX design Tbilisi", "SEO optimization Georgia", "freelance developer Georgia", "software development studio"]
+      "ka": [
+        "ვებსაიტის დამზადება",
+        "საიტის დამზადება თბილისი",
+        "ვებ დეველოპერი საქართველო",
+        "ვებ სტუდია თბილისი",
+        "ვებგვერდის დამზადება",
+        "მობაილ აპლიკაციის დამზადება",
+        "დესკტოპ აპლიკაციის შექმნა",
+        "ონლაინ მაღაზიის დამზადება",
+        "UI UX დიზაინი",
+        "SEO ოპტიმიზაცია საქართველო",
+        "პროგრამისტი დამკვეთისთვის",
+        "ვებ დეველოპმენტი"
+      ],
+      "en": [
+        "website development Georgia",
+        "web development Tbilisi",
+        "web studio Tbilisi",
+        "mobile app development Georgia",
+        "desktop app development",
+        "e-commerce website Georgia",
+        "UI UX design Tbilisi",
+        "SEO optimization Georgia",
+        "freelance developer Georgia",
+        "software development studio"
+      ]
     }
   },
-
   "nav": {
     "brand": "SKUP Studio",
     "links": {
-      "projects": { "ka": "პროექტები", "en": "Projects" },
-      "services": { "ka": "სერვისები", "en": "Services" },
-      "about": { "ka": "ჩვენ შესახებ", "en": "About" },
-      "contact": { "ka": "კონტაქტი", "en": "Contact" }
+      "projects": {
+        "ka": "პროექტები",
+        "en": "Projects"
+      },
+      "services": {
+        "ka": "სერვისები",
+        "en": "Services"
+      },
+      "about": {
+        "ka": "ჩვენ შესახებ",
+        "en": "About"
+      },
+      "contact": {
+        "ka": "კონტაქტი",
+        "en": "Contact"
+      }
+    },
+    "cta": {
+      "ka": "მოგვწერეთ",
+      "en": "Get in touch"
     }
   },
-
   "hero": {
+    "eyebrow": {
+      "ka": "ვებ სტუდია · თბილისი",
+      "en": "Web studio · Tbilisi"
+    },
     "title": {
-      "ka": "ციფრული პროდუქტები, რომლებიც ბიზნესს წინ სწევს.",
-      "en": "Digital products that move your business forward."
+      "ka": "ციფრული პროდუქტები, რომლებიც",
+      "en": "Digital products that"
+    },
+    "titleAccent": {
+      "ka": "ბიზნესს წინ სწევს.",
+      "en": "move your business forward."
     },
     "subtitle": {
-      "ka": "SKUP არის პატარა გუნდი თბილისიდან — სამი დეველოპერი, პირდაპირი კომუნიკაცია და გადაწყვეტილებები იმავე დღეს. ვქმნით ვებსაიტებს, აპლიკაციებსა და პროგრამულ პროდუქტებს, რომლებიც რეალურ საქმეს აკეთებენ.",
-      "en": "SKUP is a small studio from Tbilisi — three developers, direct communication, decisions made the same day. We build websites, apps and software products that do real work."
+      "ka": "ვქმნით ვებსაიტებს, ონლაინ მაღაზიებს და აპლიკაციებს, რომლებიც კარგად გამოიყურება და რეალურ საქმეს აკეთებს. შუამავლების გარეშე: პირდაპირი კომუნიკაცია პროდუქტის აწყობის ყველა ეტაპზე.",
+      "en": "We build websites, online stores and applications that look sharp and do real work. No middlemen: direct communication at every stage of the build."
     },
-    "ctaPrimary": { "ka": "პროექტების ნახვა", "en": "View Projects" },
-    "ctaSecondary": { "ka": "დავიწყოთ საუბარი", "en": "Let's Talk" }
+    "ctaPrimary": {
+      "ka": "პროექტების ნახვა",
+      "en": "View projects"
+    },
+    "ctaSecondary": {
+      "ka": "დავიწყოთ საუბარი",
+      "en": "Let's talk"
+    },
+    "chips": [
+      {
+        "ka": "ვებსაიტები",
+        "en": "Websites"
+      },
+      {
+        "ka": "ონლაინ მაღაზიები",
+        "en": "Online stores"
+      },
+      {
+        "ka": "აპლიკაციები",
+        "en": "Applications"
+      },
+      {
+        "ka": "UI/UX დიზაინი",
+        "en": "UI/UX design"
+      }
+    ]
   },
-
   "about": {
-    "title": { "ka": "შესახებ", "en": "About" },
+    "title": {
+      "ka": "ჩვენ შესახებ",
+      "en": "About"
+    },
     "heading": {
-      "ka": "პატარა გუნდი. სერიოზული პროდუქტის აზროვნება.",
-      "en": "A small team. Serious product thinking."
+      "ka": "სტუდია, რომელიც დეტალებს ამჩნევს.",
+      "en": "A studio that notices the details."
     },
     "body": {
-      "ka": "SKUP არის ციფრული სტუდია თბილისში — სამი დეველოპერი, ერთი გუნდი.\n\nვქმნით ვებსაიტებს, web აპლიკაციებსა და პროგრამულ პროდუქტებს სხვადასხვა სფეროს ბიზნესებისა და ორგანიზაციებისთვის.\n\nზოგი პროექტი ნულიდან იწყება. ზოგჯერ კი უკვე არსებული პროდუქტის გაუმჯობესება ან თავიდან აწყობაა საჭირო. ორივე შემთხვევაში ჩვენი მიზანი ერთია — გავაკეთოთ პროდუქტი, რომელიც კარგად გამოიყურება, მარტივად გამოიყენება და რეალურ საქმეს აკეთებს.\n\nჩვენი ზომა შეგნებული არჩევანია, არა შეზღუდვა. პატარა გუნდი ნიშნავს პირდაპირ კომუნიკაციას თქვენთან — არა მენეჯერების ჯაჭვს. არ გვიყვარს ზედმეტი ბიუროკრატია და რთული პროცესები — გვირჩევნია მკაფიო გადაწყვეტილებები და კარგი შედეგი.",
-      "en": "SKUP is a digital studio in Tbilisi — three developers, one team.\n\nWe build websites, web applications and software products for businesses and organizations across different fields.\n\nSome projects start from zero. Sometimes it's about improving or rebuilding an existing product. Either way, our goal is the same — make a product that looks good, is easy to use, and does real work.\n\nOur size is a deliberate choice, not a limitation. A small team means direct communication with you — not a chain of account managers. We don't like unnecessary bureaucracy or complicated processes — we prefer clear decisions and a good result."
+      "ka": "SKUP ციფრული სტუდიაა თბილისში. ვქმნით ვებსაიტებს, ონლაინ მაღაზიებს, web აპლიკაციებსა და პროგრამულ პროდუქტებს ბიზნესებისა და ორგანიზაციებისთვის.\n\nზოგი პროექტი ნულიდან იწყება, ზოგჯერ კი არსებული პროდუქტის გამოსწორება ან თავიდან აწყობაა საჭირო. ორივე შემთხვევაში მიზანი ერთია: პროდუქტი კარგად გამოიყურებოდეს, მარტივი იყოს გამოსაყენებლად და რეალურ შედეგს იძლეოდეს.\n\nგვირჩევნია მკაფიო გადაწყვეტილებები, მოკლე გზა და პირდაპირი საუბარი. ზედმეტი პროცესი და ბიუროკრატია პროდუქტს არ აუმჯობესებს.",
+      "en": "SKUP is a digital studio in Tbilisi. We build websites, online stores, web applications and software products for businesses and organizations.\n\nSome projects start from zero; sometimes an existing product needs fixing or a fresh rebuild. Either way the goal is the same: a product that looks good, is easy to use and delivers a real result.\n\nWe prefer clear decisions, the short route and straight conversation. Extra process and bureaucracy never made a product better."
     },
     "statement": {
-      "heading": "We don't build for the sake of building.",
+      "heading": {
+        "ka": "ვაკეთებთ იმას, რასაც პროექტი რეალურად საჭიროებს.",
+        "en": "We do what the project actually needs."
+      },
       "body": {
-        "ka": "ვაკეთებთ იმას, რასაც პროექტი რეალურად საჭიროებს — არც მეტს და არც ნაკლებს.",
-        "en": "We do what the project actually needs — no more, no less."
+        "ka": "არც მეტს და არც ნაკლებს.",
+        "en": "No more, no less."
       }
     }
   },
-
   "services": {
-    "title": { "ka": "სერვისები", "en": "Services" },
+    "title": {
+      "ka": "სერვისები",
+      "en": "Services"
+    },
     "intro": {
-      "ka": "სტრატეგია, დიზაინი და ტექნოლოგია — არა ოთხი ცალკეული სერვისი, არამედ ერთი პროცესი, რომელიც იდეას რეალურ პროდუქტამდე მიჰყავს.",
-      "en": "Strategy, design and technology — not four separate services, but one process that takes an idea to a real product."
+      "ka": "სტრატეგია, დიზაინი და ტექნოლოგია: ერთი პროცესი, რომელიც იდეას რეალურ პროდუქტამდე მიჰყავს.",
+      "en": "Strategy, design and technology: one process that takes an idea to a real product."
     },
     "items": [
       {
         "icon": "web",
-        "title": { "ka": "ვებსაიტები და Web აპლიკაციები", "en": "Websites & Web Apps" },
-        "description": {
-          "ka": "ვქმნით როგორც მარტივ ბიზნეს ვებსაიტებს, ისე უფრო რთულ web აპლიკაციებსა და პლატფორმებს.",
-          "en": "We build everything from simple business websites to more complex web applications and platforms."
+        "title": {
+          "ka": "ვებსაიტები",
+          "en": "Websites"
         },
-        "tags": ["Websites", "Web Apps", "Custom Platforms"]
+        "description": {
+          "ka": "კორპორატიული საიტები, ლენდინგები და პორტფოლიოები: სწრაფი, მობილურზე კარგად მომუშავე და საძიებო სისტემებისთვის გასაგები.",
+          "en": "Corporate sites, landing pages and portfolios: fast, mobile-first and clear to search engines."
+        },
+        "tags": [
+          "Business sites",
+          "Landing pages",
+          "SEO"
+        ]
+      },
+      {
+        "icon": "shop",
+        "title": {
+          "ka": "ონლაინ მაღაზიები",
+          "en": "Online stores"
+        },
+        "description": {
+          "ka": "კატალოგი, კალათა, გადახდა და შეკვეთების მართვა. პროდუქტის სპეციფიკაზე მორგებული და არა მზა შაბლონი.",
+          "en": "Catalog, cart, checkout and order management, tailored to the product rather than a stock template."
+        },
+        "tags": [
+          "E-commerce",
+          "WooCommerce",
+          "Checkout"
+        ]
       },
       {
         "icon": "apps",
-        "title": { "ka": "პროგრამული პროდუქტები", "en": "Software Products" },
-        "description": {
-          "ka": "თუ გჭირდებათ კონკრეტულ ამოცანაზე მორგებული პროგრამა, ვქმნით desktop და mobile პროდუქტებს თქვენი საჭიროებების მიხედვით.",
-          "en": "If you need software built for a specific task, we build desktop and mobile products tailored to your needs."
+        "title": {
+          "ka": "Web აპლიკაციები და პროგრამები",
+          "en": "Web apps & software"
         },
-        "tags": ["Desktop", "Mobile", "Custom Software"]
+        "description": {
+          "ka": "პლატფორმები, დაჯავშნის სისტემები, ადმინისტრირების პანელები, desktop და mobile აპლიკაციები კონკრეტულ ამოცანაზე მორგებით.",
+          "en": "Platforms, booking systems, admin panels, desktop and mobile apps built around a specific job."
+        },
+        "tags": [
+          "Web Apps",
+          "Desktop",
+          "Mobile"
+        ]
       },
       {
         "icon": "design",
-        "title": { "ka": "UI/UX და პროდუქტის დიზაინი", "en": "UI/UX & Product Design" },
-        "description": {
-          "ka": "ვაწყობთ პროდუქტის სტრუქტურას, მომხმარებლის გზას და ინტერფეისს ისე, რომ საბოლოო პროდუქტი უბრალოდ კარგად არ გამოიყურებოდეს — გამოყენებაც მარტივი იყოს.",
-          "en": "We structure the product, the user journey and the interface so the result doesn't just look good — it's simple to use, too."
+        "title": {
+          "ka": "UI/UX და პროდუქტის დიზაინი",
+          "en": "UI/UX & product design"
         },
-        "tags": ["UX", "UI", "Prototyping", "Design Systems"]
+        "description": {
+          "ka": "პროდუქტის სტრუქტურა, მომხმარებლის გზა და ინტერფეისი ისე, რომ შედეგი არა მარტო ლამაზი, გამოყენებაშიც მარტივი იყოს.",
+          "en": "Product structure, user journey and interface, so the result is not only beautiful but simple to use."
+        },
+        "tags": [
+          "UX",
+          "UI",
+          "Prototyping",
+          "Design systems"
+        ]
       },
       {
         "icon": "growth",
-        "title": { "ka": "არსებული პროდუქტის განვითარება", "en": "Ongoing Product Development" },
-        "description": {
-          "ka": "პროექტის გაშვებით ჩვენი სამუშაო ყოველთვის არ მთავრდება. შეგვიძლია გავაგრძელოთ არსებული პროდუქტის მხარდაჭერა, დამატება, გაუმჯობესება და ინტეგრაციები.",
-          "en": "Our work doesn't always end when a project launches. We can continue supporting, extending, improving and integrating an existing product."
+        "title": {
+          "ka": "მხარდაჭერა და განვითარება",
+          "en": "Support & ongoing development"
         },
-        "tags": ["Maintenance", "Improvements", "Integrations", "New Features"]
+        "description": {
+          "ka": "არსებული პროდუქტის დახვეწა, ახალი ფუნქციები, ინტეგრაციები და ტექნიკური მხარდაჭერა გაშვების შემდეგაც.",
+          "en": "Refining an existing product, new features, integrations and technical support after launch."
+        },
+        "tags": [
+          "Maintenance",
+          "Integrations",
+          "New features"
+        ]
       }
     ]
   },
-
   "howWeWork": {
-    "title": { "ka": "როგორ ვმუშაობთ", "en": "How We Work" },
+    "title": {
+      "ka": "როგორ ვმუშაობთ",
+      "en": "How we work"
+    },
     "subtitle": {
       "ka": "ზედმეტ პროცესებს არ ვქმნით. ჯერ ვარკვევთ, რა არის საჭირო, შემდეგ ვაკეთებთ.",
-      "en": "We don't create unnecessary process. We figure out what's needed, then we do it."
+      "en": "No unnecessary process. First we work out what is needed, then we build it."
     },
     "steps": [
       {
-        "title": { "ka": "საუბარი", "en": "Conversation" },
+        "title": {
+          "ka": "საუბარი",
+          "en": "Conversation"
+        },
         "description": {
-          "ka": "პირველ ეტაპზე ვსაუბრობთ იდეაზე, პრობლემაზე და იმაზე, თუ რისი მიღწევა გინდათ.",
-          "en": "First, we talk about the idea, the problem, and what you want to achieve."
+          "ka": "ვსაუბრობთ იდეაზე, პრობლემაზე და იმაზე, თუ რის მიღწევა გინდათ.",
+          "en": "We talk about the idea, the problem and what you want to achieve."
         }
       },
       {
-        "title": { "ka": "დაგეგმვა", "en": "Planning" },
+        "title": {
+          "ka": "დაგეგმვა",
+          "en": "Planning"
+        },
         "description": {
-          "ka": "ვაწყობთ პროდუქტის სტრუქტურას, ვადგენთ რა უნდა გაკეთდეს და ვთანხმდებით სამუშაოს მოცულობაზე.",
-          "en": "We structure the product, define what needs to be done, and agree on the scope of work."
+          "ka": "ვადგენთ სტრუქტურას, მოცულობას და ვადებს. თანხმდებით იმაზე, რა გაკეთდება.",
+          "en": "We define structure, scope and timeline, and agree on exactly what gets built."
         }
       },
       {
-        "title": { "ka": "დიზაინი და განვითარება", "en": "Design & Development" },
+        "title": {
+          "ka": "დიზაინი და აწყობა",
+          "en": "Design & build"
+        },
         "description": {
-          "ka": "ვქმნით ინტერფეისს და ვიწყებთ პროდუქტის აწყობას. პროცესში მუდმივად გაჩვენებთ პროგრესს.",
-          "en": "We design the interface and start building the product, showing you progress throughout."
+          "ka": "ვქმნით ინტერფეისს და ვაწყობთ პროდუქტს. პროგრესს მუდმივად ხედავთ.",
+          "en": "We design the interface and build the product while you see progress throughout."
         }
       },
       {
-        "title": { "ka": "გაშვება", "en": "Launch" },
+        "title": {
+          "ka": "გაშვება",
+          "en": "Launch"
+        },
         "description": {
-          "ka": "ვტესტავთ, ვასწორებთ დეტალებს და საბოლოო პროდუქტს ვუშვებთ.",
-          "en": "We test, polish the details, and ship the final product."
+          "ka": "ვტესტავთ, ვასწორებთ დეტალებს და პროდუქტს ვუშვებთ.",
+          "en": "We test, polish the details and ship."
         }
       },
       {
-        "title": { "ka": "შემდეგ", "en": "What's Next" },
+        "title": {
+          "ka": "შემდეგ",
+          "en": "What comes next"
+        },
         "description": {
-          "ka": "თუ პროექტს შემდგომი განვითარება, მხარდაჭერა ან ახალი ფუნქციები სჭირდება, შეგვიძლია ამაზეც გავაგრძელოთ მუშაობა.",
-          "en": "If the project needs further development, support, or new features, we can keep working on it."
+          "ka": "საჭიროების შემთხვევაში ვაგრძელებთ მხარდაჭერას, ცვლილებებსა და ახალ ფუნქციებს.",
+          "en": "If needed, we keep going with support, changes and new features."
         }
       }
     ]
   },
-
   "projects": {
-    "title": { "ka": "პროექტები", "en": "Projects" },
+    "title": {
+      "ka": "პროექტები",
+      "en": "Projects"
+    },
     "items": [
       {
+        "name": "Svaneti Mountain Life",
+        "image": {
+          "desktop": "/projects/svaneti/desktop.webp",
+          "tablet": "/projects/svaneti/tablet.webp",
+          "mobile": "/projects/svaneti/mobile.webp"
+        },
+        "status": {
+          "ka": "მიმდინარე პროექტი",
+          "en": "In progress"
+        },
+        "eyebrow": {
+          "ka": "ტურების გაყიდვის პლატფორმა სვანეთის მთის გიდებისთვის",
+          "en": "A tour-booking platform for Svaneti's mountain guides"
+        },
+        "description": {
+          "ka": "Svaneti Mountain Life სვანეთის სერტიფიცირებული მთის გიდების პლატფორმაა: სათხილამურო ტურინგი, ალპინიზმი, ლაშქრობა და ჯიპ-ტურები. ვქმნით საჯარო საიტს, დაჯავშნის სისტემას და ადმინისტრირების პანელს, საიდანაც ტურებსა და შეკვეთებს გუნდი თავად მართავს.",
+          "en": "Svaneti Mountain Life is a platform for Svaneti's certified mountain guides: ski touring, mountaineering, hiking and jeep tours. We are building the public site, the booking system and an admin panel from which the team manages tours and orders themselves."
+        },
+        "challenge": {
+          "ka": "მთის გიდების პროდუქტი ემოციაა, მაგრამ დაჯავშნა უნდა იყოს მარტივი და გასაგები: თარიღი, მიმართულება, პირობები.",
+          "en": "A mountain guide offers an experience, yet booking has to stay simple and clear: date, route, conditions."
+        },
+        "approach": {
+          "ka": "ვიზუალს მთა ატარებს, სტრუქტურა კი გზას უჩვენებს: ტურის არჩევა, დაჯავშნა და უკანა მხარეს მარტივი მართვა.",
+          "en": "The mountains carry the visuals while the structure shows the way: choose a tour, book it, and manage everything simply behind the scenes."
+        },
+        "tags": [
+          "Web Design",
+          "Booking Platform",
+          "CMS"
+        ],
+        "link": "https://svanetimountainlife.com/",
+        "ctaLabel": {
+          "ka": "საიტის ნახვა",
+          "en": "View site"
+        }
+      },
+      {
         "name": "Greenart",
-        "image": { "desktop": "/projects/greenart/desktop.webp", "tablet": "/projects/greenart/tablet.webp", "mobile": "/projects/greenart/mobile.webp" },
-        "eyebrow": { "ka": "Greenart-ის ახალი ვებსაიტი", "en": "Greenart's new website" },
+        "image": {
+          "desktop": "/projects/greenart/desktop.webp",
+          "tablet": "/projects/greenart/tablet.webp",
+          "mobile": "/projects/greenart/mobile.webp"
+        },
+        "eyebrow": {
+          "ka": "Greenart-ის ახალი ვებსაიტი",
+          "en": "Greenart's new website"
+        },
         "description": {
           "ka": "Greenart ბიზნესებისთვის მცენარეების მოვლის სერვისებს გთავაზობთ. ჩვენ შევქმენით მარტივი, ვიზუალური ვებსაიტი, რომელიც სერვისებს გასაგებად აჩვენებს და პოტენციურ კლიენტს კომპანიასთან დაკავშირებას უადვილებს.",
           "en": "Greenart offers plant-care services for businesses. We built a simple, visual website that presents the services clearly and makes it easy for potential clients to get in touch."
@@ -165,13 +353,24 @@
           "ka": "სტრუქტურა დავაწყვეთ არა კომპანიის გარშემო, არამედ კლიენტის კითხვების გარშემო — რას სთავაზობენ, რამდენი ღირს, როგორ დაუკავშირდე. ვიზუალს მივანდეთ ის, რასაც ტექსტი ვერ ეტევა.",
           "en": "We structured the site around the client's questions, not the company's org chart — what's offered, what it costs, how to get in touch. We let the visuals carry what text couldn't."
         },
-        "tags": ["Web Design", "Development", "Lead Generation"],
+        "tags": [
+          "Web Design",
+          "Development",
+          "Lead Generation"
+        ],
         "link": "https://www.greenart.ge/"
       },
       {
         "name": "NCODE Development",
-        "image": { "desktop": "/projects/ncode/desktop.webp", "tablet": "/projects/ncode/tablet.webp", "mobile": "/projects/ncode/mobile.webp" },
-        "eyebrow": { "ka": "საცხოვრებელი კომპლექსის გაყიდვების პლატფორმა", "en": "Sales platform for a residential complex" },
+        "image": {
+          "desktop": "/projects/ncode/desktop.webp",
+          "tablet": "/projects/ncode/tablet.webp",
+          "mobile": "/projects/ncode/mobile.webp"
+        },
+        "eyebrow": {
+          "ka": "საცხოვრებელი კომპლექსის გაყიდვების პლატფორმა",
+          "en": "Sales platform for a residential complex"
+        },
         "description": {
           "ka": "NCODE შატბერაშვილის, ვაკის პროექტისთვის შევქმენით ვებსაიტი, სადაც მომხმარებელს შეუძლია დაათვალიეროს შენობა, სართულები და ბინები, გაეცნოს ფასებსა და დაფინანსების პირობებს.",
           "en": "For NCODE's Shatberashvili project in Vake, we built a website where visitors can explore the building, floors and apartments, and review pricing and financing terms."
@@ -184,13 +383,24 @@
           "ka": "ავაწყეთ ინტერაქტიული ნავიგაცია შენობასა და ფართობებზე, სადაც მომხმარებელი თავად ირჩევს რა აინტერესებს — არა სქროლავს გრძელ სიაში, არამედ პირდაპირ პოულობს კონკრეტულ ბინას.",
           "en": "We built interactive navigation across the building and units, letting visitors choose what interests them directly — instead of scrolling a long list, they find the specific apartment right away."
         },
-        "tags": ["Web Design", "Development", "Interactive UI"],
+        "tags": [
+          "Web Design",
+          "Development",
+          "Interactive UI"
+        ],
         "link": "https://ncode-development.ge/"
       },
       {
         "name": "Rufus the Churchill",
-        "image": { "desktop": "/projects/rufus/desktop.webp", "tablet": "/projects/rufus/tablet.webp", "mobile": "/projects/rufus/mobile.webp" },
-        "eyebrow": { "ka": "დახმარება, რომელიც კონკრეტულ ცხოველამდე მიდის", "en": "Help that reaches a specific animal" },
+        "image": {
+          "desktop": "/projects/rufus/desktop.webp",
+          "tablet": "/projects/rufus/tablet.webp",
+          "mobile": "/projects/rufus/mobile.webp"
+        },
+        "eyebrow": {
+          "ka": "დახმარება, რომელიც კონკრეტულ ცხოველამდე მიდის",
+          "en": "Help that reaches a specific animal"
+        },
         "description": {
           "ka": "Rufus the Churchill არის ცხოველების დახმარების პლატფორმა. მომხმარებელს შეუძლია კონკრეტული ცხოველის არჩევა და მისი საკვებისა და მოვლის დაფინანსება.\n\nჩვენ შევქმენით პლატფორმის სტრუქტურა და donation flow ისე, რომ დახმარების პროცესი მარტივი და გასაგები ყოფილიყო.",
           "en": "Rufus the Churchill is an animal-welfare platform. Visitors can choose a specific animal and fund its food and care.\n\nWe built the platform's structure and donation flow to make the process of helping simple and clear."
@@ -203,13 +413,24 @@
           "ka": "დონაციის flow კონკრეტულ ცხოველზე ავაწყეთ, არა ზოგად გადახდის ფორმაზე — თითოეული ნაბიჯი აჩვენებს, ვისთვის მუშაობს დახმარება.",
           "en": "We built the donation flow around a specific animal, not a generic payment form — every step shows who the help is actually for."
         },
-        "tags": ["Product Design", "Development", "Donation Flow"],
+        "tags": [
+          "Product Design",
+          "Development",
+          "Donation Flow"
+        ],
         "link": "https://rufusthechurchill.org/"
       },
       {
         "name": "ABM",
-        "image": { "desktop": "/projects/abm/desktop.webp", "tablet": "/projects/abm/tablet.webp", "mobile": "/projects/abm/mobile.webp" },
-        "eyebrow": { "ka": "ABM-ის ახალი კორპორატიული ვებსაიტი", "en": "ABM's new corporate website" },
+        "image": {
+          "desktop": "/projects/abm/desktop.webp",
+          "tablet": "/projects/abm/tablet.webp",
+          "mobile": "/projects/abm/mobile.webp"
+        },
+        "eyebrow": {
+          "ka": "ABM-ის ახალი კორპორატიული ვებსაიტი",
+          "en": "ABM's new corporate website"
+        },
         "description": {
           "ka": "ABM-ისთვის შევქმენით კორპორატიული ვებსაიტი, რომელიც ორგანიზაციის საქმიანობას, სიახლეებს, კონფერენციებსა და პროფესიულ აქტივობებს ერთ სივრცეში აერთიანებს.",
           "en": "For ABM, we built a corporate website that brings the organization's work, news, conferences and professional activity together in one place."
@@ -222,13 +443,24 @@
           "ka": "კონტენტის ტიპები ერთ თანმიმდევრულ სტრუქტურაში დავალაგეთ, რომ ორგანიზაციის საქმიანობა დროთა განმავლობაში იზრდებოდეს დაბნეულობის გარეშე.",
           "en": "We organized the content types into one consistent structure, so the organization's activity could keep growing over time without becoming confusing."
         },
-        "tags": ["Web Design", "Development", "Content Structure"],
+        "tags": [
+          "Web Design",
+          "Development",
+          "Content Structure"
+        ],
         "link": "https://abm.org.ge/"
       },
       {
         "name": "Peter Moennig Foundation",
-        "image": { "desktop": "/projects/pmfinfo/desktop.webp", "tablet": "/projects/pmfinfo/tablet.webp", "mobile": "/projects/pmfinfo/mobile.webp" },
-        "eyebrow": { "ka": "ფონდის ვებსაიტი ხელოვნებისა და კულტურისთვის", "en": "A foundation site for art and culture" },
+        "image": {
+          "desktop": "/projects/pmfinfo/desktop.webp",
+          "tablet": "/projects/pmfinfo/tablet.webp",
+          "mobile": "/projects/pmfinfo/mobile.webp"
+        },
+        "eyebrow": {
+          "ka": "ფონდის ვებსაიტი ხელოვნებისა და კულტურისთვის",
+          "en": "A foundation site for art and culture"
+        },
         "description": {
           "ka": "Peter Moennig Foundation ხელოვანებს სხვადასხვა პროგრამით, გრანტითა და ინიციატივით უჭერს მხარს. საიტი აერთიანებს გამოფენებს, Open Call-ებსა და ფონდის საქმიანობას.",
           "en": "The Peter Moennig Foundation supports artists through programs, grants and initiatives. The site brings together exhibitions, open calls and the foundation's activity."
@@ -241,13 +473,24 @@
           "ka": "CMS ისე ავაწყეთ, რომ ფონდს თავად შეეძლოს ახალი გამოფენების, გრანტებისა და Open Call-ების დამატება — ჩვენზე დამოკიდებულების გარეშე.",
           "en": "We built the CMS so the foundation can add new exhibitions, grants and open calls themselves — without depending on us."
         },
-        "tags": ["Web Design", "Development", "CMS"],
+        "tags": [
+          "Web Design",
+          "Development",
+          "CMS"
+        ],
         "link": "https://pmfinfo.com/"
       },
       {
         "name": "Around Caucasus",
-        "image": { "desktop": "/projects/around-caucasus/desktop.webp", "tablet": "/projects/around-caucasus/tablet.webp", "mobile": "/projects/around-caucasus/mobile.webp" },
-        "eyebrow": { "ka": "კავკასიის აღმოჩენა ერთი საიტიდან", "en": "Discover the Caucasus from one site" },
+        "image": {
+          "desktop": "/projects/around-caucasus/desktop.webp",
+          "tablet": "/projects/around-caucasus/tablet.webp",
+          "mobile": "/projects/around-caucasus/mobile.webp"
+        },
+        "eyebrow": {
+          "ka": "კავკასიის აღმოჩენა ერთი საიტიდან",
+          "en": "Discover the Caucasus from one site"
+        },
         "description": {
           "ka": "Around Caucasus-ისთვის შევქმენით მრავალგვერდიანი ტურისტული ვებსაიტი, სადაც მომხმარებელს მარტივად შეუძლია სხვადასხვა ტიპის ტურის დათვალიერება — ლაშქრობებიდან და ველოტურებიდან კულინარიულ გამოცდილებებამდე.",
           "en": "For Around Caucasus, we built a multi-page tourism website where visitors can easily browse different kinds of tours — from hiking and biking to culinary experiences."
@@ -260,13 +503,24 @@
           "ka": "ტურები კატეგორიების მიხედვით დავყავით (ლაშქრობა, ველოტური, კულინარია) და თითოეულს ცალკე სივრცე მივეცით — მომხმარებელი პირდაპირ თავის ინტერესამდე მიდის.",
           "en": "We split tours by category (hiking, biking, culinary) and gave each its own space — visitors go straight to what interests them."
         },
-        "tags": ["Web Design", "Development", "Content Structure"],
+        "tags": [
+          "Web Design",
+          "Development",
+          "Content Structure"
+        ],
         "link": "https://around-caucasus.com/"
       },
       {
         "name": "Asomtavari",
-        "image": { "desktop": "/projects/asomtavari/desktop.webp", "tablet": "/projects/asomtavari/tablet.webp", "mobile": "/projects/asomtavari/mobile.webp" },
-        "eyebrow": { "ka": "ქართული ანბანი, როგორც პერსონალური ნივთი", "en": "The Georgian alphabet, as a personal object" },
+        "image": {
+          "desktop": "/projects/asomtavari/desktop.webp",
+          "tablet": "/projects/asomtavari/tablet.webp",
+          "mobile": "/projects/asomtavari/mobile.webp"
+        },
+        "eyebrow": {
+          "ka": "ქართული ანბანი, როგორც პერსონალური ნივთი",
+          "en": "The Georgian alphabet, as a personal object"
+        },
         "description": {
           "ka": "Asomtavari ქმნის ხელნაკეთ ნივთებს ქართული ანბანის მოტივებით. ჩვენ შევქმენით ონლაინ მაღაზია, სადაც მომხმარებელს შეუძლია პროდუქტების დათვალიერება, პერსონალიზაცია და შეკვეთა.",
           "en": "Asomtavari makes handcrafted pieces inspired by the Georgian alphabet. We built an online store where customers can browse, personalize and order products."
@@ -279,14 +533,28 @@
           "ka": "WooCommerce-ზე პერსონალიზაციის ნაბიჯი პირდაპირ პროდუქტის გვერდზე ავაწყეთ, რომ მომხმარებელს კალათამდე მისვლისას უკვე ჰქონდეს ზუსტად ის, რაც უნდოდა.",
           "en": "We built the personalization step into WooCommerce right on the product page, so by the time a customer reaches the cart, they already have exactly what they wanted."
         },
-        "tags": ["E-commerce", "WordPress", "WooCommerce"],
+        "tags": [
+          "E-commerce",
+          "WordPress",
+          "WooCommerce"
+        ],
         "link": "https://asomtavari.com/",
-        "ctaLabel": { "ka": "მაღაზიის ნახვა", "en": "View Shop" }
+        "ctaLabel": {
+          "ka": "მაღაზიის ნახვა",
+          "en": "View Shop"
+        }
       },
       {
         "name": "Blades.GE",
-        "image": { "desktop": "/projects/blades/desktop.webp", "tablet": "/projects/blades/tablet.webp", "mobile": "/projects/blades/mobile.webp" },
-        "eyebrow": { "ka": "ონლაინ მაღაზია სპეციალიზებული პროდუქტებისთვის", "en": "An online store for specialized products" },
+        "image": {
+          "desktop": "/projects/blades/desktop.webp",
+          "tablet": "/projects/blades/tablet.webp",
+          "mobile": "/projects/blades/mobile.webp"
+        },
+        "eyebrow": {
+          "ka": "ონლაინ მაღაზია სპეციალიზებული პროდუქტებისთვის",
+          "en": "An online store for specialized products"
+        },
         "description": {
           "ka": "Blades.GE-სთვის შევქმენით სრულფასოვანი e-commerce გამოცდილება პროდუქტების კატალოგით, ფასდაკლებებით, კალათითა და შეკვეთის პროცესით.",
           "en": "For Blades.GE, we built a full e-commerce experience with a product catalog, sales, cart and checkout flow."
@@ -299,75 +567,280 @@
           "ka": "სრული e-commerce ნაკადი ავაწყეთ ნულიდან — კატალოგი, ფასდაკლებები, კალათა და checkout — WooCommerce-ის საფუძველზე, მაგრამ პროდუქტის სპეციფიკაზე მორგებული.",
           "en": "We built the full e-commerce flow from the ground up — catalog, sales, cart and checkout — on WooCommerce, but tailored to the specifics of the product."
         },
-        "tags": ["E-commerce", "WordPress", "WooCommerce"],
+        "tags": [
+          "E-commerce",
+          "WordPress",
+          "WooCommerce"
+        ],
         "link": "https://blades.ge/",
-        "ctaLabel": { "ka": "მაღაზიის ნახვა", "en": "View Shop" }
+        "ctaLabel": {
+          "ka": "მაღაზიის ნახვა",
+          "en": "View Shop"
+        }
       }
     ]
   },
-
-  "trust": {
-    "title": { "ka": "მტკიცებულება", "en": "Proof" },
-    "heading": {
-      "ka": "დაპირების ნაცვლად — ცოცხალი პროექტები.",
-      "en": "Instead of promises — live projects."
-    },
-    "body": {
-      "ka": "ტესტიმონიალების ნაცვლად, უბრალოდ გადახედეთ საიტებს, რომლებიც უკვე მუშაობს. თითოეული ქვემოთ ცოცხალია — შეგიძლიათ თავად შეამოწმოთ.",
-      "en": "Instead of testimonials, take a look at sites that are already live. Each one below is real — you can check it yourself."
-    },
-    "items": [
-      { "name": "Greenart", "url": "https://www.greenart.ge/" },
-      { "name": "NCODE Development", "url": "https://ncode-development.ge/" },
-      { "name": "ABM", "url": "https://abm.org.ge/" }
-    ]
-  },
-
   "contact": {
-    "title": { "ka": "კონტაქტი", "en": "Contact" },
+    "title": {
+      "ka": "კონტაქტი",
+      "en": "Contact"
+    },
     "heading": {
-      "ka": "გაქვთ პროექტი, რომლის გაკეთებაც გინდათ?",
-      "en": "Have a project you want to build?"
+      "ka": "გაქვთ იდეა ან პროექტი?",
+      "en": "Have an idea or a project?"
     },
     "body": {
-      "ka": "მოგვწერეთ რამდენიმე სიტყვით რას გეგმავთ. დანარჩენს ერთად გავარკვევთ.",
-      "en": "Tell us a few words about what you're planning. We'll figure out the rest together."
+      "ka": "მოგვწერეთ რამდენიმე სიტყვით, რას გეგმავთ. პირველი კონსულტაცია უფასოა, ვალდებულების გარეშე.",
+      "en": "Tell us in a few words what you are planning. The first consultation is free, with no obligation."
     },
-    "ctaLabel": { "ka": "მოგვწერეთ", "en": "Message Us" },
-    "infoLabel": { "ka": "საკონტაქტო ინფორმაცია", "en": "Contact Information" },
+    "ctaLabel": {
+      "ka": "მოგვწერეთ",
+      "en": "Message Us"
+    },
+    "infoLabel": {
+      "ka": "საკონტაქტო ინფორმაცია",
+      "en": "Contact Information"
+    },
     "email": "hello@skup.ge",
     "phone": "+995 571 77 99 31",
-    "location": { "ka": "თბილისი, საქართველო", "en": "Tbilisi, Georgia" },
+    "whatsapp": "https://wa.me/995571779931",
+    "location": {
+      "ka": "თბილისი, საქართველო",
+      "en": "Tbilisi, Georgia"
+    },
     "links": [
-      { "label": "GitHub", "url": "" },
-      { "label": "LinkedIn", "url": "" },
-      { "label": "Telegram", "url": "" }
+      {
+        "label": "Facebook",
+        "url": "https://www.facebook.com/1573058065882997"
+      },
+      {
+        "label": "Instagram",
+        "url": "https://www.instagram.com/skup.ge/"
+      }
     ],
     "form": {
-      "nameLabel": { "ka": "თქვენი სახელი", "en": "Your Name" },
-      "namePlaceholder": { "ka": "სახელი", "en": "Name" },
-      "emailLabel": { "ka": "ელფოსტა", "en": "Email" },
-      "messageLabel": { "ka": "რას გეგმავთ?", "en": "What are you planning?" },
-      "messagePlaceholder": { "ka": "მოგვიყევით მოკლედ პროექტის შესახებ...", "en": "Tell us briefly about the project..." },
-      "typeLabel": { "ka": "რა ტიპის პროექტია?", "en": "What type of project is it?" },
+      "nameLabel": {
+        "ka": "თქვენი სახელი",
+        "en": "Your Name"
+      },
+      "namePlaceholder": {
+        "ka": "სახელი",
+        "en": "Name"
+      },
+      "emailLabel": {
+        "ka": "ელფოსტა",
+        "en": "Email"
+      },
+      "messageLabel": {
+        "ka": "რას გეგმავთ?",
+        "en": "What are you planning?"
+      },
+      "messagePlaceholder": {
+        "ka": "მოგვიყევით მოკლედ პროექტის შესახებ...",
+        "en": "Tell us briefly about the project..."
+      },
+      "typeLabel": {
+        "ka": "რა ტიპის პროექტია?",
+        "en": "What type of project is it?"
+      },
       "types": [
-        { "value": "website", "label": { "ka": "ვებსაიტი", "en": "Website" } },
-        { "value": "webapp", "label": { "ka": "Web აპლიკაცია", "en": "Web App" } },
-        { "value": "mobile", "label": { "ka": "მობაილ აპლიკაცია", "en": "Mobile App" } },
-        { "value": "desktop", "label": { "ka": "დესკტოპ პროგრამა", "en": "Desktop Software" } },
-        { "value": "ecommerce", "label": { "ka": "ონლაინ მაღაზია", "en": "E-commerce" } },
-        { "value": "other", "label": { "ka": "სხვა", "en": "Other" } }
+        {
+          "value": "website",
+          "label": {
+            "ka": "ვებსაიტი",
+            "en": "Website"
+          }
+        },
+        {
+          "value": "webapp",
+          "label": {
+            "ka": "Web აპლიკაცია",
+            "en": "Web App"
+          }
+        },
+        {
+          "value": "mobile",
+          "label": {
+            "ka": "მობაილ აპლიკაცია",
+            "en": "Mobile App"
+          }
+        },
+        {
+          "value": "desktop",
+          "label": {
+            "ka": "დესკტოპ პროგრამა",
+            "en": "Desktop Software"
+          }
+        },
+        {
+          "value": "ecommerce",
+          "label": {
+            "ka": "ონლაინ მაღაზია",
+            "en": "E-commerce"
+          }
+        },
+        {
+          "value": "other",
+          "label": {
+            "ka": "სხვა",
+            "en": "Other"
+          }
+        }
       ],
-      "budgetLabel": { "ka": "სავარაუდო ბიუჯეტი (არასავალდებულო)", "en": "Estimated budget (optional)" },
-      "budgetPlaceholder": { "ka": "მაგ. 2000-4000 ₾", "en": "e.g. $1,000–3,000" },
-      "timelineLabel": { "ka": "სასურველი ვადა (არასავალდებულო)", "en": "Timeline (optional)" },
-      "timelinePlaceholder": { "ka": "მაგ. 1-2 თვეში", "en": "e.g. within 1–2 months" },
-      "submit": { "ka": "შეტყობინების გაგზავნა", "en": "Send Message" }
+      "budgetLabel": {
+        "ka": "სავარაუდო ბიუჯეტი (არასავალდებულო)",
+        "en": "Estimated budget (optional)"
+      },
+      "budgetPlaceholder": {
+        "ka": "თუ წინასწარ განსაზღვრული გაქვთ",
+        "en": "If you have one in mind"
+      },
+      "timelineLabel": {
+        "ka": "სასურველი ვადა (არასავალდებულო)",
+        "en": "Timeline (optional)"
+      },
+      "timelinePlaceholder": {
+        "ka": "მაგ. 1-2 თვეში",
+        "en": "e.g. within 1–2 months"
+      },
+      "submit": {
+        "ka": "შეტყობინების გაგზავნა",
+        "en": "Send Message"
+      }
     }
   },
-
   "footer": {
-    "tagline": { "ka": "ციფრული სტუდია თბილისიდან.", "en": "Digital studio based in Tbilisi." },
-    "text": { "ka": "ყველა უფლება დაცულია.", "en": "All rights reserved." }
+    "tagline": {
+      "ka": "ვებ სტუდია თბილისიდან.",
+      "en": "Web studio based in Tbilisi."
+    },
+    "text": {
+      "ka": "ყველა უფლება დაცულია.",
+      "en": "All rights reserved."
+    }
+  },
+  "why": {
+    "title": {
+      "ka": "რატომ SKUP",
+      "en": "Why SKUP"
+    },
+    "heading": {
+      "ka": "ნაკლები ხმაური, მეტი დეტალი.",
+      "en": "Less noise, more detail."
+    },
+    "items": [
+      {
+        "title": {
+          "ka": "დიზაინი ბიზნესისთვის",
+          "en": "Design that serves the business"
+        },
+        "description": {
+          "ka": "ლამაზი საკმარისი არ არის. ყოველი ბლოკი იმისთვის არსებობს, რომ ვიზიტორმა გაიგოს, დაგიჯეროს და დაგიკავშირდეს.",
+          "en": "Looking good is not enough. Every block exists so that a visitor understands, trusts you and gets in touch."
+        }
+      },
+      {
+        "title": {
+          "ka": "ქართულად კარგად აწყობილი",
+          "en": "Built properly for Georgian"
+        },
+        "description": {
+          "ka": "ქართული შრიფტები, ტექსტის რიტმი და ორენოვანი სტრუქტურა თავიდანვე გათვალისწინებულია და არა ბოლოს მიმაგრებული.",
+          "en": "Georgian typography, text rhythm and a bilingual structure are planned from day one, not bolted on at the end."
+        }
+      },
+      {
+        "title": {
+          "ka": "პირდაპირი კომუნიკაცია",
+          "en": "Direct communication"
+        },
+        "description": {
+          "ka": "პროგრესს ხედავთ დასაწყისიდან გაშვებამდე და ყოველთვის იცით, პროექტი რა ეტაპზეა.",
+          "en": "You see progress from the first sketch to launch and always know where the project stands."
+        }
+      },
+      {
+        "title": {
+          "ka": "გაშვების შემდეგაც გვერდით",
+          "en": "Still there after launch"
+        },
+        "description": {
+          "ka": "მხარდაჭერა, ცვლილებები და ახალი ფუნქციები: როცა ბიზნესი იზრდება, საიტიც მასთან ერთად იზრდება.",
+          "en": "Support, changes and new features: as your business grows, your site grows with it."
+        }
+      }
+    ]
+  },
+  "faq": {
+    "title": {
+      "ka": "ხშირი კითხვები",
+      "en": "FAQ"
+    },
+    "heading": {
+      "ka": "რაც ხშირად გვეკითხებიან.",
+      "en": "What people often ask us."
+    },
+    "items": [
+      {
+        "q": {
+          "ka": "რა ღირს ვებსაიტის დამზადება?",
+          "en": "How much does a website cost?"
+        },
+        "a": {
+          "ka": "ფასი დამოკიდებულია საიტის ტიპზე, სირთულეზე და დიზაინის მოცულობაზე, ამიტომ თითოეულ პროექტს ინდივიდუალურად ვაფასებთ. მოგვწერეთ, რა გჭირდებათ, და პირველი კონსულტაცია უფასოა, ვალდებულების გარეშე.",
+          "en": "The price depends on the type of site, its complexity and the amount of design, so we quote each project individually. Tell us what you need; the first consultation is free and carries no obligation."
+        }
+      },
+      {
+        "q": {
+          "ka": "რამდენ ხანში მზადდება საიტი?",
+          "en": "How long does a site take?"
+        },
+        "a": {
+          "ka": "მცირე ვებსაიტი ჩვეულებრივ რამდენიმე კვირას ითხოვს, ონლაინ მაღაზია ან პლატფორმა უფრო მეტს. ზუსტ ვადას პროექტის მოცულობის გარკვევის შემდეგ ვასახელებთ.",
+          "en": "A small website usually takes a few weeks; an online store or a platform takes longer. We give an exact timeline once the scope is clear."
+        }
+      },
+      {
+        "q": {
+          "ka": "რა უნდა მქონდეს მზად დასაწყებად?",
+          "en": "What do I need to get started?"
+        },
+        "a": {
+          "ka": "საკმარისია იდეა და მოკლე აღწერა, რისი მიღწევა გსურთ. ლოგო, ტექსტები და ფოტოები თუ გაქვთ, კარგი; თუ არა, გირჩევთ, როგორ მოვამზადოთ.",
+          "en": "An idea and a short description of what you want to achieve is enough. If you have a logo, copy and photos, great; if not, we will advise how to prepare them."
+        }
+      },
+      {
+        "q": {
+          "ka": "შევძლებ თავად შევცვალო საიტის შინაარსი?",
+          "en": "Can I edit the content myself?"
+        },
+        "a": {
+          "ka": "დიახ. საიტს ვაწყობთ ისე, რომ ტექსტები, ფოტოები, პროდუქტები ან სიახლეები თავად დაამატოთ, საჭიროების შემთხვევაში ადმინისტრირების პანელით.",
+          "en": "Yes. We build the site so you can add texts, photos, products or news yourself, using an admin panel where it makes sense."
+        }
+      },
+      {
+        "q": {
+          "ka": "გაშვების შემდეგ დამეხმარებით?",
+          "en": "Will you support the site after launch?"
+        },
+        "a": {
+          "ka": "დიახ. შეგვიძლია საიტის მხარდაჭერა, ახალი ფუნქციების დამატება და გაუმჯობესება, როცა ბიზნესი იზრდება.",
+          "en": "Yes. We can maintain the site, add new features and improve it as your business grows."
+        }
+      },
+      {
+        "q": {
+          "ka": "მუშაობთ ქართულ და ინგლისურ ენაზე?",
+          "en": "Do you build Georgian and English sites?"
+        },
+        "a": {
+          "ka": "დიახ, ორენოვან საიტებსაც ვაკეთებთ. თითოეული ენა ცალკე, საძიებო სისტემებისთვის გასაგები გვერდია.",
+          "en": "Yes, including bilingual sites. Each language is its own page that search engines can read."
+        }
+      }
+    ]
   }
 }
