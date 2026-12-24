@@ -6,8 +6,8 @@
       "en": "SKUP Studio — Website Development in Tbilisi, Online Stores & Apps"
     },
     "description": {
-      "ka": "SKUP Studio ვებ სტუდიაა თბილისიდან: ვებსაიტების დამზადება, ონლაინ მაღაზიები, web და მობაილ აპლიკაციები, UI/UX დიზაინი, SEO და რეკლამა სოციალურ ქსელებში. პირველი კონსულტაცია უფასოა.",
-      "en": "SKUP Studio is a web studio in Tbilisi, Georgia: website development, online stores, web and mobile apps, UI/UX design, SEO and social media ads. The first consultation is free."
+      "ka": "SKUP Studio ვებ სტუდიაა თბილისიდან: ვებსაიტების დამზადება, ონლაინ მაღაზიები, web და მობაილ აპლიკაციები, UI/UX დიზაინი, SEO, სოციალური ქსელების მართვა და რეკლამა. პირველი კონსულტაცია უფასოა.",
+      "en": "SKUP Studio is a web studio in Tbilisi, Georgia: website development, online stores, web and mobile apps, UI/UX design, SEO, social media management and ads. The first consultation is free."
     },
     "keywords": {
       "ka": [
@@ -106,8 +106,8 @@
         "en": "UI/UX design"
       },
       {
-        "ka": "რეკლამა",
-        "en": "Advertising"
+        "ka": "სოციალური ქსელები და რეკლამა",
+        "en": "Social media & ads"
       }
     ]
   },
@@ -145,6 +145,22 @@
       "en": "Strategy, design and technology: one process that takes an idea to a real product."
     },
     "items": [
+      {
+        "icon": "sales",
+        "title": {
+          "ka": "მეტი გაყიდვა",
+          "en": "More sales"
+        },
+        "description": {
+          "ka": "გაქვთ სერვისი ან პროდუქტი? დაგეხმარებით, მეტი გაყიდოთ: სოციალური ქსელების მართვით, რეკლამით და ვებსაიტით. აირჩიეთ ერთი ან სრული კომბინაცია. შეგვიძლია სოციალური ქსელებით დავიწყოთ და საიტი შემდეგ დავამატოთ.",
+          "en": "Have a service or a product? We help you sell more through social media management, advertising and a website. Choose one or the full combination. We can start with social media and add the website later."
+        },
+        "tags": [
+          "Social media",
+          "Ads",
+          "Website"
+        ]
+      },
       {
         "icon": "web",
         "title": {
@@ -208,22 +224,6 @@
           "UI",
           "Prototyping",
           "Design systems"
-        ]
-      },
-      {
-        "icon": "ads",
-        "title": {
-          "ka": "რეკლამა სოციალურ ქსელებში",
-          "en": "Social media advertising"
-        },
-        "description": {
-          "ka": "ვქმნით ბიზნესის გვერდს, ვამზადებთ პოსტებს და ვუშვებთ რეკლამას, რომ მეტმა ადამიანმა მოგწეროთ და დაგირეკოთ. ბოლოს ანგარიშს გაძლევთ: რამდენმა ნახა, რამდენი გამოგეხმაურათ და რა დაიხარჯა.",
-          "en": "We set up your business page, prepare the posts and run the ads, so more people message and call you. At the end you get a report: how many saw it, how many responded and what was spent."
-        },
-        "tags": [
-          "Facebook",
-          "Instagram",
-          "Ads"
         ]
       },
       {
@@ -700,10 +700,10 @@
           }
         },
         {
-          "value": "ads",
+          "value": "sales",
           "label": {
-            "ka": "რეკლამა სოციალურ ქსელებში",
-            "en": "Social media ads"
+            "ka": "მეტი გაყიდვა",
+            "en": "More sales"
           }
         },
         {
@@ -860,12 +860,12 @@
       },
       {
         "q": {
-          "ka": "შემიძლია მხოლოდ რეკლამა შევუკვეთო, საიტის გარეშე?",
-          "en": "Can I order advertising only, without a website?"
+          "ka": "სოციალური ქსელები, რეკლამა და საიტი ერთად უნდა შევუკვეთო?",
+          "en": "Do I have to order social media, ads and a website together?"
         },
         "a": {
-          "ka": "დიახ, რეკლამისთვის საიტი აუცილებელი არ არის. თუ ბიზნესის გვერდი არ გაქვთ, მასაც შევქმნით. გაყიდვების რაოდენობას წინასწარ ვერ დაგპირდებით, სამაგიეროდ, ბოლოს ნახავთ, რა დაიხარჯა და რამდენი ადამიანი გამოგეხმაურათ.",
-          "en": "Yes, you do not need a website to advertise. If you have no business page, we will create one. We cannot promise a number of sales in advance, but at the end you will see what was spent and how many people responded."
+          "ka": "არა, როგორც გირჩევნიათ: ცალ-ცალკე ან ერთად. შეგვიძლია სოციალური ქსელებით დავიწყოთ და საიტი მაშინ დავამატოთ, როცა დაგჭირდებათ. გაყიდვების რაოდენობას წინასწარ ვერ დაგპირდებით, სამაგიეროდ, ნახავთ, რა დაიხარჯა და რამდენი ადამიანი გამოგეხმაურათ.",
+          "en": "No, it is up to you: separately or together. We can start with social media and add the website when you need it. We cannot promise a number of sales in advance, but you will see what was spent and how many people responded."
         }
       },
       {
