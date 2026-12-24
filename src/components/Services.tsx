@@ -38,6 +38,12 @@ const icons: Record<ServiceIconKey, React.ReactNode> = {
       <path d="M3.5 9h17M9 20.5V9" stroke="currentColor" strokeWidth="1.6" />
     </svg>
   ),
+  ads: (
+    <svg viewBox="0 0 24 24" fill="none" aria-hidden="true">
+      <path d="M4 10v4h3l8 4.5v-13L7 10H4Z" stroke="currentColor" strokeWidth="1.6" strokeLinejoin="round" />
+      <path d="M8 14.3V19h2.6v-3.2M18 9.5a3.6 3.6 0 0 1 0 5" stroke="currentColor" strokeWidth="1.6" strokeLinecap="round" strokeLinejoin="round" />
+    </svg>
+  ),
   growth: (
     <svg viewBox="0 0 24 24" fill="none" aria-hidden="true">
       <path d="M4 17.5 9.5 12l3.2 3.2L20 7.5" stroke="currentColor" strokeWidth="1.6" strokeLinecap="round" strokeLinejoin="round" />

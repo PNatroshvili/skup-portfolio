@@ -4,7 +4,7 @@ export type LocalizedText = Record<Locale, string>;
 
 /** Keys map to the icon set in Services.tsx — kept out of content as JSX,
  * so content/site.json stays plain data with no markup or emoji in it. */
-export type ServiceIconKey = "web" | "shop" | "apps" | "design" | "growth";
+export type ServiceIconKey = "web" | "shop" | "apps" | "design" | "ads" | "growth";
 
 export interface ServiceItem {
   icon: ServiceIconKey;
