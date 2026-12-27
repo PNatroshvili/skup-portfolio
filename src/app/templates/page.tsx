@@ -1,4 +1,4 @@
-import type { Metadata } from "next";
+import type { Metadata, Viewport } from "next";
 import { LanguageProvider } from "@/components/LanguageProvider";
 import Header from "@/components/Header";
 import Footer from "@/components/Footer";
@@ -15,6 +15,8 @@ const image = {
   height: 630,
   alt: "SKUP Studio, მზა საიტები",
 };
+
+export const viewport: Viewport = { themeColor: "#faf8f4", colorScheme: "light" };
 
 export const metadata: Metadata = {
   title,
@@ -40,11 +42,13 @@ export const metadata: Metadata = {
 export default function TemplatesPage() {
   return (
     <LanguageProvider locale="ka">
-      <Header home={false} />
-      <main className="flex-1">
-        <TemplateGallery />
-      </main>
-      <Footer home={false} />
+      <div className="light-page flex flex-1 flex-col bg-bg text-fg">
+        <Header home={false} />
+        <main className="flex-1">
+          <TemplateGallery />
+        </main>
+        <Footer home={false} />
+      </div>
     </LanguageProvider>
   );
 }

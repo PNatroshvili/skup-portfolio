@@ -22,7 +22,23 @@ export interface SiteTemplate {
   price: number;
   package: string;
   includes: string[];
+  /** The line of work, a key of CATEGORIES. */
+  category?: string;
 }
+
+/** In the order they are shown. The keys are also in the address: /templates/#avto. */
+export const CATEGORIES: Record<string, string> = {
+  saxli: "სახლი და მშენებლობა",
+  avto: "ავტო და გადაზიდვა",
+  silamaze: "სილამაზე და სპორტი",
+  janmrteloba: "ჯანმრთელობა",
+  kveba: "კვება",
+  turizmi: "ტურიზმი",
+  codna: "სწავლება და კონსულტაცია",
+  magazia: "ონლაინ მაღაზია",
+  xeloba: "ფოტო და ხელნაკეთი",
+  sxva: "სხვა",
+};
 
 export interface TemplateList {
   /** ₾ a year. */
@@ -33,6 +49,12 @@ export interface TemplateList {
 }
 
 export const savedList: TemplateList = snapshot;
+
+const savedCategories = new Map(savedList.templates.map((t) => [t.base, t.category]));
+export function categoryOf(t: SiteTemplate): string {
+  const category = t.category ?? savedCategories.get(t.base) ?? "";
+  return Object.hasOwn(CATEGORIES, category) ? category : "sxva";
+}
 
 const isTemplate = (t: Partial<SiteTemplate> | null) =>
   !!t &&

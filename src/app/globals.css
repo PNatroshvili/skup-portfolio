@@ -26,6 +26,22 @@
   --accent-soft: rgba(203, 184, 148, 0.12);
 }
 
+/* The templates page is light: the same names, other values. The rest of the
+   site stays dark. Text colours pass WCAG AA against --bg. */
+body:has(.light-page),
+.light-page {
+  --bg: #faf8f4;
+  --surface: #ffffff;
+  --surface-2: #f1ede5;
+  --line: rgba(32, 28, 20, 0.1);
+  --line-strong: rgba(32, 28, 20, 0.2);
+  --fg: #1d1b18;
+  --muted: #5a554d;
+  --subtle: #6f695f;
+  --accent: #7c6230;
+  --accent-soft: rgba(124, 98, 48, 0.1);
+}
+
 @theme inline {
   --color-bg: var(--bg);
   --color-surface: var(--surface);
@@ -91,6 +107,13 @@ body {
 .reveal.is-visible {
   opacity: 1;
   transform: none;
+}
+
+/* Pages of the site fade into each other. */
+@media (prefers-reduced-motion: no-preference) {
+  @view-transition {
+    navigation: auto;
+  }
 }
 
 /* ---- Skeleton --------------------------------------------------------- */
