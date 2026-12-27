@@ -27,7 +27,7 @@ GitHub Actions ავტომატურად ააშენებს და
 
 სია და ფასები აქ არ იწერება: გვერდი მათ `demo.skup.ge/nimushi/list.json`-დან კითხულობს, რომელსაც
 `skup-messenger-bot`-ის `src/templates.ts` ქმნის. `content/templates.json` სათადარიგო ასლია.
-გაფილტრული ბმულები: `/templates/#avto` (კატეგორია), `/templates/#400` (ფასი), `/templates/#magazia/400`.
+გაფილტრული ბმულები: `/templates/#avto` (კატეგორია), `/templates/#300` (ფასი), `/templates/#magazia/300`.
 კატეგორიების სახელები `src/lib/templates.ts`-შია.
 
 ## ლოკალური გაშვება

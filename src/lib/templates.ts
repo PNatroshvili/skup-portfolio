@@ -37,6 +37,7 @@ export const CATEGORIES: Record<string, string> = {
   codna: "სწავლება და კონსულტაცია",
   magazia: "ონლაინ მაღაზია",
   xeloba: "ფოტო და ხელნაკეთი",
+  qvelmoqmedeba: "ქველმოქმედება",
   sxva: "სხვა",
 };
 
@@ -82,6 +83,9 @@ export async function loadList(signal: AbortSignal): Promise<TemplateList | null
     return null;
   }
 }
+
+/** The package says so in its name, whatever its price is. */
+export const isPremium = (t: SiteTemplate) => t.package.startsWith("პრემიუმ");
 
 export const liveUrl = (t: SiteTemplate) => `${DEMO}/${t.slug}`;
 export const pictureUrl = (t: SiteTemplate, view: "desktop" | "mobile") =>

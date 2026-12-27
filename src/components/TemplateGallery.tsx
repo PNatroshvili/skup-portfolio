@@ -13,6 +13,7 @@ import {
   askUrl,
   CATEGORIES,
   categoryOf,
+  isPremium,
   liveUrl,
   loadList,
   orderUrl,
@@ -23,7 +24,7 @@ import {
 
 /**
  * The choice lives in the address, so a filtered list can be sent as a link:
- * /templates/#avto, /templates/#400 or /templates/#magazia/400.
+ * /templates/#avto, /templates/#300 or /templates/#magazia/300.
  */
 const onHash = (notify: () => void) => {
   window.addEventListener("hashchange", notify);
@@ -235,8 +236,13 @@ function Card({ template }: { template: SiteTemplate }) {
       {/* The rows line up across the cards beside each other, however long a title is. */}
       <div className="px-5 pt-5">
         <div className="flex items-center justify-between gap-3">
-          <span className={template.style ? "rounded-full bg-surface-2 px-3 py-1 text-[12px] font-medium text-muted" : ""}>
-            {template.style}
+          <span className="flex flex-wrap gap-1.5 text-[12px] font-medium">
+            {isPremium(template) && (
+              <span className="rounded-full bg-accent px-3 py-1 text-white">პრემიუმ</span>
+            )}
+            {template.style && (
+              <span className="rounded-full bg-surface-2 px-3 py-1 text-muted">{template.style}</span>
+            )}
           </span>
           <span className="whitespace-nowrap text-xl font-medium leading-7 text-fg">{template.price} ₾</span>
         </div>
