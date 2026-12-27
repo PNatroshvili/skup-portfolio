@@ -135,8 +135,10 @@ function Chips<T extends string | number>({
       highlight.current.style.transform = `translate(${button.offsetLeft}px, ${button.offsetTop}px)`;
     };
     place();
-    // The font arrives late and the row can change its width.
+    // The font arrives late, and a window of another width moves the buttons
+    // without resizing them, so the row is watched too, with its padding.
     const resized = new ResizeObserver(place);
+    if (row.current) resized.observe(row.current, { box: "border-box" });
     for (const button of row.current?.querySelectorAll("button") ?? []) resized.observe(button);
     return () => resized.disconnect();
   }, [chosen, options]);

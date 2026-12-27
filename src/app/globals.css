@@ -40,9 +40,9 @@ body:has(.light-page),
   --fg: #212326;
   --muted: #585b60;
   --subtle: #6a6d72;
-  --accent: #5b5e63;
-  --accent-soft: rgba(91, 94, 99, 0.1);
-  --button: #5b5e63;
+  --accent: #111111;
+  --accent-soft: rgba(17, 17, 17, 0.1);
+  --button: #111111;
 }
 
 @theme inline {
