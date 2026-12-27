@@ -8,7 +8,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
   const base = "https://skup.ge";
   const lastModified = new Date();
 
-  // Two real, separately indexable pages: "/" (ka) and "/en/" (en). #anchor
+  // The home page is two real, separately indexable pages: "/" (ka) and "/en/" (en). #anchor
   // fragments aren't distinct crawlable resources — Google folds them into
   // the base page and never indexes them separately, so they don't belong
   // here (they previously showed up as noise in Search Console's
@@ -27,6 +27,13 @@ export default function sitemap(): MetadataRoute.Sitemap {
       changeFrequency: "monthly",
       priority: 0.9,
       alternates: { languages: { ka: base, en: `${base}/en/` } },
+    },
+    // Georgian only.
+    {
+      url: `${base}/templates/`,
+      lastModified,
+      changeFrequency: "weekly",
+      priority: 0.9,
     },
   ];
 }

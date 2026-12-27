@@ -23,6 +23,12 @@ git push
 
 GitHub Actions ავტომატურად ააშენებს და გამოაქვეყნებს განახლებულ საიტს (1-2 წუთში).
 
+## მზა საიტების გვერდი (`/templates/`)
+
+სია და ფასები აქ არ იწერება: გვერდი მათ `demo.skup.ge/nimushi/list.json`-დან კითხულობს, რომელსაც
+`skup-messenger-bot`-ის `src/templates.ts` ქმნის. `content/templates.json` სათადარიგო ასლია.
+ფასით გაფილტრული ბმული: `/templates/#400`.
+
 ## ლოკალური გაშვება
 
 ```bash

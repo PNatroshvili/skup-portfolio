@@ -7,16 +7,23 @@ import { siteContent } from "@/lib/content";
 
 const navItems = [
   { key: "projects", href: "#projects" },
+  { key: "templates", href: "/templates/" },
   { key: "services", href: "#services" },
   { key: "about", href: "#about" },
   { key: "contact", href: "#contact" },
 ] as const;
 
-export default function Header() {
+/** `home` is false on pages without the home page's sections, so that the links lead back to them. */
+export default function Header({ home = true }: { home?: boolean }) {
   const { t, locale } = useLanguage();
   const [open, setOpen] = useState(false);
   const [scrolled, setScrolled] = useState(false);
   const nav = siteContent.nav;
+  const root = home ? "" : locale === "ka" ? "/" : "/en/";
+  // The templates page is in Georgian only.
+  const items = navItems
+    .filter((item) => item.key !== "templates" || locale === "ka")
+    .map((item) => ({ ...item, href: item.href.startsWith("#") ? root + item.href : item.href }));
 
   useEffect(() => {
     const onScroll = () => setScrolled(window.scrollY > 12);
@@ -34,12 +41,12 @@ export default function Header() {
       }`}
     >
       <div className="mx-auto flex max-w-6xl items-center justify-between px-6 py-5">
-        <a href="#top" aria-label={nav.brand}>
+        <a href={home ? "#top" : root} aria-label={nav.brand}>
           <Logo />
         </a>
 
         <nav className="hidden items-center gap-9 md:flex">
-          {navItems.map((item) => (
+          {items.map((item) => (
             <a
               key={item.key}
               href={item.href}
@@ -53,7 +60,7 @@ export default function Header() {
 
         <div className="flex items-center gap-2">
           <a
-            href="#contact"
+            href={`${root}#contact`}
             className="hidden rounded-full bg-fg px-4 py-1.5 text-[12px] font-medium text-bg transition-opacity hover:opacity-85 sm:inline-flex"
           >
             {t(nav.cta)}
@@ -102,7 +109,7 @@ export default function Header() {
       >
         <nav className="min-h-0">
           <div className="flex flex-col px-6 py-3">
-            {navItems.map((item) => (
+            {items.map((item) => (
               <a
                 key={item.key}
                 href={item.href}

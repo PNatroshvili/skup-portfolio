@@ -1,0 +1,74 @@
+import snapshot from "../../content/templates.json";
+
+/**
+ * Ready-made site templates. The list belongs to the skup-messenger-bot
+ * repository (src/templates.ts), where the Messenger bot takes its examples
+ * and prices from. It is published at LIST_URL, and the page reads it when it
+ * opens, so a new template or price shows up here without a new deploy.
+ * content/templates.json is a copy for the first paint, for search engines,
+ * and for when the list can't be reached.
+ */
+export const DEMO = "https://demo.skup.ge";
+export const LIST_URL = `${DEMO}/nimushi/list.json`;
+const MESSENGER = "https://m.me/1573058065882997";
+
+export interface SiteTemplate {
+  slug: string;
+  /** The slug without its style: the styles of one site share it. */
+  base: string;
+  /** "" when the site comes in one style only. */
+  style: string;
+  title: string;
+  price: number;
+  package: string;
+  includes: string[];
+}
+
+export interface TemplateList {
+  /** ₾ a year. */
+  domain: number;
+  /** ₾ a month. */
+  hosting: number;
+  templates: SiteTemplate[];
+}
+
+export const savedList: TemplateList = snapshot;
+
+const isTemplate = (t: Partial<SiteTemplate> | null) =>
+  !!t &&
+  /^[a-z0-9-]+$/.test(t.slug ?? "") &&
+  typeof t.title === "string" &&
+  typeof t.style === "string" &&
+  typeof t.package === "string" &&
+  typeof t.price === "number" &&
+  Array.isArray(t.includes);
+
+/** The published list, or null if it isn't there or isn't what we expect. */
+export async function loadList(signal: AbortSignal): Promise<TemplateList | null> {
+  try {
+    const response = await fetch(LIST_URL, { signal });
+    if (!response.ok) return null;
+    const list: TemplateList = await response.json();
+    const complete =
+      typeof list.domain === "number" &&
+      typeof list.hosting === "number" &&
+      Array.isArray(list.templates) &&
+      list.templates.length > 0 &&
+      list.templates.every(isTemplate);
+    return complete ? list : null;
+  } catch {
+    return null;
+  }
+}
+
+export const liveUrl = (t: SiteTemplate) => `${DEMO}/${t.slug}`;
+export const pictureUrl = (t: SiteTemplate, view: "desktop" | "mobile") =>
+  `${DEMO}/nimushi/cards/${t.slug}-${view}.jpg`;
+/** Opens Messenger with a message that names the site, ready to send. */
+export const orderUrl = (t: SiteTemplate) =>
+  `${MESSENGER}?text=${encodeURIComponent(
+    `გამარჯობა! ეს საიტი მინდა: ${t.title}, ${liveUrl(t).replace("https://", "")}`
+  )}`;
+export const askUrl = `${MESSENGER}?text=${encodeURIComponent(
+  "გამარჯობა! საიტი მინდა და შერჩევაში დამეხმარეთ."
+)}`;

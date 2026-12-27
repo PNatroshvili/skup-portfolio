@@ -6,15 +6,22 @@ import { siteContent } from "@/lib/content";
 
 const navItems = [
   { key: "projects", href: "#projects" },
+  { key: "templates", href: "/templates/" },
   { key: "services", href: "#services" },
   { key: "about", href: "#about" },
   { key: "contact", href: "#contact" },
 ] as const;
 
-export default function Footer() {
-  const { t } = useLanguage();
+/** `home` is false on pages without the home page's sections, so that the links lead back to them. */
+export default function Footer({ home = true }: { home?: boolean }) {
+  const { t, locale } = useLanguage();
   const year = new Date().getFullYear();
   const nav = siteContent.nav;
+  const root = home ? "" : locale === "ka" ? "/" : "/en/";
+  // The templates page is in Georgian only.
+  const items = navItems
+    .filter((item) => item.key !== "templates" || locale === "ka")
+    .map((item) => ({ ...item, href: item.href.startsWith("#") ? root + item.href : item.href }));
   const contact = siteContent.contact;
 
   return (
@@ -29,7 +36,7 @@ export default function Footer() {
           </div>
 
           <nav className="flex flex-col gap-2.5">
-            {navItems.map((item) => (
+            {items.map((item) => (
               <a
                 key={item.key}
                 href={item.href}

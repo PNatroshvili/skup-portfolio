@@ -61,6 +61,7 @@ export interface SiteContent {
       about: LocalizedText;
       services: LocalizedText;
       projects: LocalizedText;
+      templates: LocalizedText;
       contact: LocalizedText;
     };
   };
