@@ -16,7 +16,7 @@ const image = {
   alt: "SKUP Studio, მზა საიტები",
 };
 
-export const viewport: Viewport = { themeColor: "#faf8f4", colorScheme: "light" };
+export const viewport: Viewport = { themeColor: "#f8f8f9", colorScheme: "light" };
 
 export const metadata: Metadata = {
   title,

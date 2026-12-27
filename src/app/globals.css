@@ -24,22 +24,25 @@
   /* A single restrained accent (warm sand) instead of neon indigo. */
   --accent: #cbb894;
   --accent-soft: rgba(203, 184, 148, 0.12);
+  /* Filled buttons. */
+  --button: var(--fg);
 }
 
 /* The templates page is light: the same names, other values. The rest of the
    site stays dark. Text colours pass WCAG AA against --bg. */
 body:has(.light-page),
 .light-page {
-  --bg: #faf8f4;
+  --bg: #f8f8f9;
   --surface: #ffffff;
-  --surface-2: #f1ede5;
-  --line: rgba(32, 28, 20, 0.1);
-  --line-strong: rgba(32, 28, 20, 0.2);
-  --fg: #1d1b18;
-  --muted: #5a554d;
-  --subtle: #6f695f;
-  --accent: #7c6230;
-  --accent-soft: rgba(124, 98, 48, 0.1);
+  --surface-2: #f0f0f2;
+  --line: rgba(17, 24, 39, 0.09);
+  --line-strong: rgba(17, 24, 39, 0.18);
+  --fg: #212326;
+  --muted: #585b60;
+  --subtle: #6a6d72;
+  --accent: #5b5e63;
+  --accent-soft: rgba(91, 94, 99, 0.1);
+  --button: #5b5e63;
 }
 
 @theme inline {
@@ -53,6 +56,7 @@ body:has(.light-page),
   --color-subtle: var(--subtle);
   --color-accent: var(--accent);
   --color-accent-soft: var(--accent-soft);
+  --color-button: var(--button);
   --font-sans: var(--font-georgian-sans);
   --font-display: var(--font-georgian-serif);
 }

@@ -61,7 +61,7 @@ export default function Header({ home = true }: { home?: boolean }) {
         <div className="flex items-center gap-2">
           <a
             href={`${root}#contact`}
-            className="hidden rounded-full bg-fg px-4 py-1.5 text-[12px] font-medium text-bg transition-opacity hover:opacity-85 sm:inline-flex"
+            className="hidden rounded-full bg-button px-4 py-1.5 text-[12px] font-medium text-bg transition-opacity hover:opacity-85 sm:inline-flex"
           >
             {t(nav.cta)}
           </a>

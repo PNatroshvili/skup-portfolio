@@ -169,7 +169,7 @@ function Chips<T extends string | number>({
           aria-pressed={chosen === value}
           onClick={() => onChoose(value)}
           className={`relative shrink-0 cursor-pointer whitespace-nowrap rounded-full px-3.5 py-2 text-[13px] font-medium transition-colors duration-300 ${
-            chosen === value ? "text-bg" : "text-muted hover:text-fg"
+            chosen === value ? "text-white" : "text-muted hover:text-fg"
           }`}
         >
           {text}
@@ -198,53 +198,66 @@ function Picture({ template, view }: { template: SiteTemplate; view: "desktop" |
       height={height}
       loading="lazy"
       decoding="async"
-      className={`h-full w-full object-cover object-top transition-[opacity,transform] duration-700 ease-out motion-reduce:transition-none ${
+      className={`h-full w-full object-cover object-top transition-[opacity,scale] duration-[900ms] ease-[ease] motion-reduce:transition-none ${
         loaded ? "opacity-100" : "opacity-0"
-      } ${view === "desktop" ? "group-hover:scale-[1.03]" : ""}`}
+      } ${view === "desktop" ? "group-hover:scale-[1.035] motion-reduce:group-hover:scale-100" : ""}`}
     />
   );
 }
 
-const PRESS = "transition duration-300 ease-out active:scale-[0.97] motion-reduce:transform-none";
+/** Tailwind 4 moves and scales with `translate` and `scale`, so these are what a transition must name, not `transform`. */
+const PRESS =
+  "transition-[color,background-color,border-color,opacity,scale] duration-500 ease-[ease] active:scale-[0.97] active:duration-150 motion-reduce:transition-none motion-reduce:active:scale-100";
 
 function Card({ template }: { template: SiteTemplate }) {
   const name = template.style ? `${template.title}, ${template.style}` : template.title;
 
   return (
-    <article data-card={template.slug} className="flex h-full flex-col">
+    <article
+      data-card={template.slug}
+      className="row-span-4 grid grid-rows-subgrid overflow-hidden rounded-2xl border border-line bg-surface shadow-[0_1px_2px_rgba(17,24,39,0.05),0_10px_28px_-18px_rgba(17,24,39,0.25)] transition-[translate,box-shadow] duration-700 ease-[ease] group-hover:-translate-y-1 group-hover:shadow-[0_2px_4px_rgba(17,24,39,0.05),0_26px_48px_-22px_rgba(17,24,39,0.35)] motion-reduce:transition-none motion-reduce:group-hover:translate-y-0"
+    >
       <a
         href={liveUrl(template)}
         target="_blank"
         rel="noopener"
         aria-label={`${name}: ნახეთ ცოცხლად`}
-        className="group relative block pb-4 pr-3"
+        className="relative block aspect-[1600/1060] overflow-hidden border-b border-line bg-surface-2"
       >
-        <span className="block aspect-[1600/1060] overflow-hidden rounded-lg border border-line-strong bg-surface-2 shadow-[0_18px_40px_-28px_rgba(32,28,20,0.5)] transition-shadow duration-500 group-hover:shadow-[0_28px_50px_-24px_rgba(32,28,20,0.6)] motion-reduce:transition-none">
-          <Picture template={template} view="desktop" />
-        </span>
-        <span className="absolute bottom-0 right-0 block aspect-[390/844] w-[19%] overflow-hidden rounded-[10px] border-[3px] border-[#1b1b1e] bg-surface-2 shadow-[0_12px_28px_-10px_rgba(32,28,20,0.45)] transition-transform duration-500 ease-out group-hover:-translate-y-1.5 motion-reduce:transform-none">
+        <Picture template={template} view="desktop" />
+        <span className="absolute -bottom-3 right-4 block aspect-[390/844] w-[19%] overflow-hidden rounded-[10px] border-[3px] border-[#22262c] bg-surface-2 shadow-[0_10px_24px_-8px_rgba(17,24,39,0.5)] transition-[translate] duration-[900ms] ease-[ease] group-hover:-translate-y-2 motion-reduce:transition-none motion-reduce:group-hover:translate-y-0">
           <Picture template={template} view="mobile" />
         </span>
       </a>
 
-      <div className="mt-4 flex items-start justify-between gap-4">
-        <div>
-          <h3 className="font-display text-lg font-medium leading-snug text-fg">{template.title}</h3>
-          {template.style && <p className="mt-1 text-[13px] text-accent">{template.style}</p>}
+      {/* The rows line up across the cards beside each other, however long a title is. */}
+      <div className="px-5 pt-5">
+        <div className="flex items-center justify-between gap-3">
+          <span className={template.style ? "rounded-full bg-surface-2 px-3 py-1 text-[12px] font-medium text-muted" : ""}>
+            {template.style}
+          </span>
+          <span className="whitespace-nowrap text-xl font-medium leading-7 text-fg">{template.price} ₾</span>
         </div>
-        <p className="shrink-0 whitespace-nowrap font-display text-lg font-medium leading-snug text-fg">
-          {template.price} ₾
-        </p>
+        <h3 className="mt-3 font-display text-lg font-medium leading-snug text-fg">{template.title}</h3>
       </div>
 
-      <p className="mt-3 text-[13px] leading-relaxed text-muted">{template.includes.join(" · ")}</p>
+      <ul className="space-y-1.5 px-5 pt-3 text-[13px] leading-relaxed text-muted">
+        {template.includes.map((line) => (
+          <li key={line} className="flex gap-2.5">
+            <svg viewBox="0 0 16 16" fill="none" aria-hidden="true" className="mt-[3px] h-3.5 w-3.5 shrink-0 text-subtle">
+              <path d="m3 8.5 3.2 3.2L13 5" stroke="currentColor" strokeWidth="1.6" strokeLinecap="round" strokeLinejoin="round" />
+            </svg>
+            {line}
+          </li>
+        ))}
+      </ul>
 
-      <div className="mt-auto flex gap-2.5 pt-5">
+      <div className="flex gap-2.5 p-5">
         <a
           href={liveUrl(template)}
           target="_blank"
           rel="noopener"
-          className={`flex-1 whitespace-nowrap rounded-full border border-line-strong px-3 py-2.5 text-center text-[13px] font-medium text-fg hover:border-fg ${PRESS}`}
+          className={`flex-1 whitespace-nowrap rounded-full border border-line-strong px-2 py-2.5 text-center text-[13px] font-medium text-fg hover:border-subtle hover:bg-surface-2 ${PRESS}`}
         >
           ნახეთ ცოცხლად
         </a>
@@ -253,7 +266,7 @@ function Card({ template }: { template: SiteTemplate }) {
           target="_blank"
           rel="noopener"
           aria-label={`ეს მინდა: ${name}`}
-          className={`flex-1 whitespace-nowrap rounded-full bg-fg px-3 py-2.5 text-center text-[13px] font-medium text-bg hover:opacity-85 ${PRESS}`}
+          className={`flex-1 whitespace-nowrap rounded-full bg-button px-2 py-2.5 text-center text-[13px] font-medium text-white hover:opacity-85 ${PRESS}`}
         >
           ეს მინდა
         </a>
@@ -386,9 +399,14 @@ export default function TemplateGallery() {
                 >
                   {CATEGORIES[value]}
                 </h2>
-                <div className="mt-8 grid gap-x-8 gap-y-14 sm:grid-cols-2 lg:grid-cols-3">
+                <div className="mt-8 grid gap-x-6 sm:grid-cols-2 lg:grid-cols-3">
                   {templates.map((template, i) => (
-                    <Reveal key={template.slug} delay={(i % 3) * 70}>
+                    <Reveal
+                      key={template.slug}
+                      delay={(i % 3) * 70}
+                      // It stays still while the card rises, so the pointer never slips off the edge.
+                      className="group row-span-4 mb-6 grid grid-rows-subgrid"
+                    >
                       <Card template={template} />
                     </Reveal>
                   ))}
@@ -432,7 +450,7 @@ export default function TemplateGallery() {
             href={askUrl}
             target="_blank"
             rel="noopener"
-            className={`shrink-0 rounded-full bg-fg px-6 py-3 text-[13px] font-medium text-bg hover:opacity-85 ${PRESS}`}
+            className={`shrink-0 rounded-full bg-button px-6 py-3 text-[13px] font-medium text-white hover:opacity-85 ${PRESS}`}
           >
             მოგვწერეთ Messenger-ში
           </a>
