@@ -431,7 +431,7 @@ export default function TemplateGallery() {
             </h1>
             <p className="mt-6 max-w-lg text-[15px] leading-relaxed text-muted md:text-base md:leading-relaxed">
               {list.templates.length} მზა დიზაინი. გახსენით ცოცხლად და მოგვწერეთ, რომელი მოგწონთ.
-              ტექსტებს, ფოტოებს, ფერებსა და პროდუქტებს თქვენს სურვილზე მოვარგებთ.
+              ტექსტებს, ფოტოებს, ფერებსა და პროდუქტებს თქვენს სურვილს მოვარგებთ.
             </p>
             <dl className="mt-9 flex max-w-lg divide-x divide-line-strong">
               {[
@@ -475,7 +475,7 @@ export default function TemplateGallery() {
                 setQuery(event.target.value);
               }}
               placeholder="მოძებნეთ: სალონი, მაღაზია..."
-              aria-label="თიმფლეითის ძებნა"
+              aria-label="მზა საიტის ძებნა"
               className="h-11 w-full rounded-full border border-line-strong bg-surface pl-11 pr-4 text-base text-fg transition-colors duration-300 placeholder:text-subtle hover:border-subtle md:text-[13px]"
             />
           </div>
@@ -562,8 +562,8 @@ export default function TemplateGallery() {
             <div>
               <h2 className="font-display text-[28px] font-medium leading-tight text-fg md:text-[36px]">ვერ აირჩიეთ?</h2>
               <p className="mt-3.5 max-w-xl text-[15px] leading-relaxed text-muted">
-                მოგვწერეთ, რას საქმიანობთ, და შესაფერის ნიმუშს გაჩვენებთ. საიტს თქვენი საკუთარი
-                დიზაინითაც ვაკეთებთ.
+                მოგვწერეთ, რას საქმიანობთ, და შესაფერის ნიმუშს შეგირჩევთ. შეგვიძლია, საიტი
+                ინდივიდუალური დიზაინითაც შეგიქმნათ.
               </p>
             </div>
             <a
@@ -576,7 +576,7 @@ export default function TemplateGallery() {
             </a>
           </div>
           <p className="mt-6 text-[13px] leading-relaxed text-subtle">
-            ნიმუშებში სახელები, ფასები და პროდუქტები მოგონილია.
+            ნიმუშებში სახელები, ფასები და პროდუქტები გამოგონილია.
           </p>
         </div>
       </section>

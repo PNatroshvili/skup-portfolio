@@ -37,8 +37,8 @@ const ogSvg = `
     <path d="M51 54h12" stroke="${ACCENT}" stroke-width="4" stroke-linecap="round"/>
   </g>
   <text x="100" y="290" font-family="Arial, sans-serif" font-size="26" letter-spacing="6" fill="${ACCENT}">SKUP STUDIO</text>
-  <text x="100" y="360" font-family="Arial, sans-serif" font-size="58" font-weight="600" fill="${FG}">ვებ, დესკტოპ და მობაილ</text>
-  <text x="100" y="428" font-family="Arial, sans-serif" font-size="58" font-weight="600" fill="${FG}">დეველოპმენტი</text>
+  <text x="100" y="360" font-family="Arial, sans-serif" font-size="58" font-weight="600" fill="${FG}">ვქმნით ვებსაიტებს, რომლებიც</text>
+  <text x="100" y="428" font-family="Arial, sans-serif" font-size="58" font-weight="600" fill="${FG}">თქვენს ბიზნესს ზრდის</text>
   <text x="100" y="500" font-family="Arial, sans-serif" font-size="26" fill="#97948e">skup.ge</text>
 </svg>`;
 

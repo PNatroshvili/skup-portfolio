@@ -17,13 +17,13 @@ function NotFoundContent() {
           </p>
           <h1 className="mt-6 text-xl font-medium text-fg">
             {t({
-              ka: "ეს გვერდი ვერ მოიძებნა",
+              ka: "გვერდი ვერ მოიძებნა",
               en: "This page couldn't be found",
             })}
           </h1>
           <p className="mt-3 text-[14px] leading-relaxed text-muted">
             {t({
-              ka: "ბმული შეიძლება მოძველებული იყოს, ან გვერდი გადატანილია.",
+              ka: "შესაძლოა, ბმული მოძველებულია ან გვერდი გადავიტანეთ.",
               en: "The link may be outdated, or the page has moved.",
             })}
           </p>

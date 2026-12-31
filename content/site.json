@@ -2,38 +2,37 @@
   "_readme": "ეს ფაილი მართავს მთელ საიტის კონტენტს. ყველა ტექსტური ველი არის ორენოვანი ობიექტი { \"ka\": \"...\", \"en\": \"...\" }. ცვლილების შემდეგ უბრალოდ git commit + push გააკეთეთ — საიტი ავტომატურად განახლდება (იხ. README.md).",
   "meta": {
     "title": {
-      "ka": "SKUP Studio — ვებსაიტის დამზადება თბილისში, ონლაინ მაღაზიები და აპლიკაციები",
-      "en": "SKUP Studio — Website Development in Tbilisi, Online Stores & Apps"
+      "ka": "SKUP Studio — ვებსაიტების დამზადება, ონლაინ მაღაზიები და აპლიკაციები",
+      "en": "SKUP Studio — Website Development, Online Stores & Apps"
     },
     "description": {
-      "ka": "SKUP Studio ვებ სტუდიაა თბილისიდან: ვებსაიტების დამზადება, ონლაინ მაღაზიები, web და მობაილ აპლიკაციები, UI/UX დიზაინი, SEO, სოციალური ქსელების მართვა და რეკლამა. პირველი კონსულტაცია უფასოა.",
-      "en": "SKUP Studio is a web studio in Tbilisi, Georgia: website development, online stores, web and mobile apps, UI/UX design, SEO, social media management and ads. The first consultation is free."
+      "ka": "SKUP ვებსაიტების სტუდიაა. ვქმნით ვებსაიტებს, ონლაინ მაღაზიებსა და აპლიკაციებს, ვზრუნავთ დიზაინზე, SEO-ზე, სოციალურ ქსელებსა და რეკლამაზე. პირველი კონსულტაცია უფასოა.",
+      "en": "SKUP is a web studio. We build websites, online stores, web and mobile apps, and take care of design, SEO, social media and ads. The first consultation is free."
     },
     "keywords": {
       "ka": [
         "ვებსაიტის დამზადება",
-        "საიტის დამზადება თბილისი",
+        "საიტის დამზადება",
+        "საიტის დამზადება ფასი",
+        "მზა საიტები",
+        "ვებსაიტების სტუდია",
         "ვებ დეველოპერი საქართველო",
-        "ვებ სტუდია თბილისი",
         "ვებგვერდის დამზადება",
-        "მობაილ აპლიკაციის დამზადება",
-        "დესკტოპ აპლიკაციის შექმნა",
         "ონლაინ მაღაზიის დამზადება",
+        "მობილური აპლიკაციის დამზადება",
+        "ვებაპლიკაციის დამზადება",
         "UI UX დიზაინი",
-        "SEO ოპტიმიზაცია საქართველო",
-        "პროგრამისტი დამკვეთისთვის",
-        "ვებ დეველოპმენტი"
+        "SEO ოპტიმიზაცია საქართველო"
       ],
       "en": [
         "website development Georgia",
-        "web development Tbilisi",
-        "web studio Tbilisi",
+        "web development Georgia",
+        "web studio Georgia",
         "mobile app development Georgia",
         "desktop app development",
         "e-commerce website Georgia",
-        "UI UX design Tbilisi",
+        "UI UX design Georgia",
         "SEO optimization Georgia",
-        "freelance developer Georgia",
         "software development studio"
       ]
     }
@@ -69,28 +68,28 @@
   },
   "hero": {
     "eyebrow": {
-      "ka": "ვებ სტუდია · თბილისი",
-      "en": "Web studio · Tbilisi"
+      "ka": "ვებსაიტების სტუდია",
+      "en": "Web studio"
     },
     "title": {
-      "ka": "ციფრული პროდუქტები, რომლებიც",
-      "en": "Digital products that"
+      "ka": "ვქმნით ვებსაიტებს, რომლებიც",
+      "en": "We build websites that"
     },
     "titleAccent": {
-      "ka": "ბიზნესს წინ სწევს.",
-      "en": "move your business forward."
+      "ka": "თქვენს ბიზნესს ზრდის.",
+      "en": "grow your business."
     },
     "subtitle": {
-      "ka": "ვქმნით ვებსაიტებს, ონლაინ მაღაზიებს და აპლიკაციებს, რომლებიც კარგად გამოიყურება და რეალურ საქმეს აკეთებს. შუამავლების გარეშე: პირდაპირი კომუნიკაცია პროდუქტის აწყობის ყველა ეტაპზე.",
-      "en": "We build websites, online stores and applications that look sharp and do real work. No middlemen: direct communication at every stage of the build."
+      "ka": "ონლაინ მაღაზიიდან აპლიკაციამდე: ლამაზი დიზაინი, მარტივი გამოყენება და თქვენს საქმეზე მორგებული ფუნქციები. შუამავლების გარეშე, პირდაპირი კომუნიკაციით პროექტის ყველა ეტაპზე.",
+      "en": "From online stores to applications: sharp design, easy to use, with features shaped around your work. No middlemen, just direct communication at every stage."
     },
     "ctaPrimary": {
-      "ka": "პროექტების ნახვა",
+      "ka": "ნახეთ პროექტები",
       "en": "View projects"
     },
     "ctaSecondary": {
-      "ka": "დავიწყოთ საუბარი",
-      "en": "Let's talk"
+      "ka": "უფასო კონსულტაცია",
+      "en": "Free consultation"
     },
     "chips": [
       {
@@ -125,16 +124,16 @@
       "en": "A studio that notices the details."
     },
     "body": {
-      "ka": "SKUP ციფრული სტუდიაა თბილისში. ვქმნით ვებსაიტებს, ონლაინ მაღაზიებს, web აპლიკაციებსა და პროგრამულ პროდუქტებს ბიზნესებისა და ორგანიზაციებისთვის.\n\nზოგი პროექტი ნულიდან იწყება, ზოგჯერ კი არსებული პროდუქტის გამოსწორება ან თავიდან აწყობაა საჭირო. ორივე შემთხვევაში მიზანი ერთია: პროდუქტი კარგად გამოიყურებოდეს, მარტივი იყოს გამოსაყენებლად და რეალურ შედეგს იძლეოდეს.\n\nგვირჩევნია მკაფიო გადაწყვეტილებები, მოკლე გზა და პირდაპირი საუბარი. ზედმეტი პროცესი და ბიუროკრატია პროდუქტს არ აუმჯობესებს.",
-      "en": "SKUP is a digital studio in Tbilisi. We build websites, online stores, web applications and software products for businesses and organizations.\n\nSome projects start from zero; sometimes an existing product needs fixing or a fresh rebuild. Either way the goal is the same: a product that looks good, is easy to use and delivers a real result.\n\nWe prefer clear decisions, the short route and straight conversation. Extra process and bureaucracy never made a product better."
+      "ka": "SKUP ვებსაიტების სტუდიაა. ბიზნესებისა და ორგანიზაციებისთვის ვქმნით საიტებს, ონლაინ მაღაზიებს, ვებაპლიკაციებსა და პროგრამულ პროდუქტებს.\n\nზოგი პროექტი ნულიდან იწყება, ზოგჯერ კი არსებული პროდუქტის გაუმჯობესება ან თავიდან აწყობაა საჭირო. ორივე შემთხვევაში მიზანი ერთია: პროდუქტი კარგად გამოიყურებოდეს, მოსახერხებელი იყოს და რეალურ შედეგს იძლეოდეს.\n\nგვირჩევნია მკაფიო გადაწყვეტილებები და პირდაპირი საუბარი. ზედმეტი პროცესი და ბიუროკრატია პროდუქტს არ აუმჯობესებს.",
+      "en": "SKUP is a web studio. We build websites, online stores, web applications and software products for businesses and organizations.\n\nSome projects start from zero; sometimes an existing product needs fixing or a fresh rebuild. Either way the goal is the same: a product that looks good, is easy to use and delivers a real result.\n\nWe prefer clear decisions, the short route and straight conversation. Extra process and bureaucracy never made a product better."
     },
     "statement": {
       "heading": {
-        "ka": "ვაკეთებთ იმას, რასაც პროექტი რეალურად საჭიროებს.",
+        "ka": "ვაკეთებთ იმას, რაც პროექტს ნამდვილად სჭირდება.",
         "en": "We do what the project actually needs."
       },
       "body": {
-        "ka": "არც მეტს და არც ნაკლებს.",
+        "ka": "არც მეტს, არც ნაკლებს.",
         "en": "No more, no less."
       }
     }
@@ -145,8 +144,8 @@
       "en": "Services"
     },
     "intro": {
-      "ka": "სტრატეგია, დიზაინი და ტექნოლოგია: ერთი პროცესი, რომელიც იდეას რეალურ პროდუქტამდე მიჰყავს.",
-      "en": "Strategy, design and technology: one process that takes an idea to a real product."
+      "ka": "სტრატეგია, დიზაინი და ტექნოლოგია ერთ პროცესში: იდეიდან მზა პროდუქტამდე.",
+      "en": "Strategy, design and technology in one process, from idea to finished product."
     },
     "items": [
       {
@@ -156,7 +155,7 @@
           "en": "More sales"
         },
         "description": {
-          "ka": "გაქვთ სერვისი ან პროდუქტი? დაგეხმარებით, მეტი გაყიდოთ: სოციალური ქსელების მართვით, რეკლამით და ვებსაიტით. აირჩიეთ ერთი ან სრული კომბინაცია. შეგვიძლია სოციალური ქსელებით დავიწყოთ და საიტი შემდეგ დავამატოთ.",
+          "ka": "გაქვთ სერვისი ან პროდუქტი? დაგეხმარებით, მეტი გაყიდოთ სოციალური ქსელების, რეკლამისა და ვებსაიტის საშუალებით. აირჩიეთ ერთი მიმართულება ან სამივე ერთად. შეგვიძლია, სოციალური ქსელებით დავიწყოთ და საიტი მოგვიანებით დავამატოთ.",
           "en": "Have a service or a product? We help you sell more through social media management, advertising and a website. Choose one or the full combination. We can start with social media and add the website later."
         },
         "tags": [
@@ -172,7 +171,7 @@
           "en": "Websites"
         },
         "description": {
-          "ka": "კორპორატიული საიტები, ლენდინგები და პორტფოლიოები: სწრაფი, მობილურზე კარგად მომუშავე და საძიებო სისტემებისთვის გასაგები.",
+          "ka": "კორპორატიული საიტები, სარეკლამო გვერდები და პორტფოლიოები: სწრაფი, ტელეფონზე მოსახერხებელი და საძიებო სისტემებისთვის გამართული.",
           "en": "Corporate sites, landing pages and portfolios: fast, mobile-first and clear to search engines."
         },
         "tags": [
@@ -188,8 +187,8 @@
           "en": "Online stores"
         },
         "description": {
-          "ka": "კატალოგი, კალათა, გადახდა და შეკვეთების მართვა. პროდუქტის სპეციფიკაზე მორგებული და არა მზა შაბლონი.",
-          "en": "Catalog, cart, checkout and order management, tailored to the product rather than a stock template."
+          "ka": "კატალოგი, კალათა, გადახდა და შეკვეთების მართვა. ყველაფერი თქვენს პროდუქტსა და მყიდველზე მორგებული.",
+          "en": "Catalog, cart, checkout and order management, all tailored to your product and your customers."
         },
         "tags": [
           "E-commerce",
@@ -200,11 +199,11 @@
       {
         "icon": "apps",
         "title": {
-          "ka": "Web აპლიკაციები და პროგრამები",
+          "ka": "ვებაპლიკაციები და პროგრამები",
           "en": "Web apps & software"
         },
         "description": {
-          "ka": "პლატფორმები, დაჯავშნის სისტემები, ადმინისტრირების პანელები, desktop და mobile აპლიკაციები კონკრეტულ ამოცანაზე მორგებით.",
+          "ka": "პლატფორმები, დაჯავშნის სისტემები, ადმინ პანელები, კომპიუტერისა და ტელეფონის აპლიკაციები, შექმნილი თქვენი კონკრეტული ამოცანისთვის.",
           "en": "Platforms, booking systems, admin panels, desktop and mobile apps built around a specific job."
         },
         "tags": [
@@ -220,7 +219,7 @@
           "en": "UI/UX & product design"
         },
         "description": {
-          "ka": "პროდუქტის სტრუქტურა, მომხმარებლის გზა და ინტერფეისი ისე, რომ შედეგი არა მარტო ლამაზი, გამოყენებაშიც მარტივი იყოს.",
+          "ka": "ვგეგმავთ პროდუქტის სტრუქტურას, მომხმარებლის გზასა და ინტერფეისს ისე, რომ შედეგი არა მარტო ლამაზი, არამედ მოსახერხებელიც იყოს.",
           "en": "Product structure, user journey and interface, so the result is not only beautiful but simple to use."
         },
         "tags": [
@@ -237,7 +236,7 @@
           "en": "Support & ongoing development"
         },
         "description": {
-          "ka": "არსებული პროდუქტის დახვეწა, ახალი ფუნქციები, ინტეგრაციები და ტექნიკური მხარდაჭერა გაშვების შემდეგაც.",
+          "ka": "ვხვეწთ არსებულ პროდუქტს, ვამატებთ ახალ ფუნქციებსა და ინტეგრაციებს და ტექნიკურად გვერდით გიდგავართ გაშვების შემდეგაც.",
           "en": "Refining an existing product, new features, integrations and technical support after launch."
         },
         "tags": [
@@ -254,7 +253,7 @@
       "en": "How we work"
     },
     "subtitle": {
-      "ka": "ზედმეტ პროცესებს არ ვქმნით. ჯერ ვარკვევთ, რა არის საჭირო, შემდეგ ვაკეთებთ.",
+      "ka": "ზედმეტ პროცესებს არ ვქმნით: ჯერ ვარკვევთ, რა გჭირდებათ, შემდეგ კი ვაკეთებთ.",
       "en": "No unnecessary process. First we work out what is needed, then we build it."
     },
     "steps": [
@@ -264,7 +263,7 @@
           "en": "Conversation"
         },
         "description": {
-          "ka": "ვსაუბრობთ იდეაზე, პრობლემაზე და იმაზე, თუ რის მიღწევა გინდათ.",
+          "ka": "ვსაუბრობთ თქვენს იდეაზე, პრობლემასა და იმაზე, რისი მიღწევაც გსურთ.",
           "en": "We talk about the idea, the problem and what you want to achieve."
         }
       },
@@ -274,7 +273,7 @@
           "en": "Planning"
         },
         "description": {
-          "ka": "ვადგენთ სტრუქტურას, მოცულობას და ვადებს. თანხმდებით იმაზე, რა გაკეთდება.",
+          "ka": "ვადგენთ სტრუქტურას, სამუშაოს მოცულობასა და ვადებს და ზუსტად ვთანხმდებით, რა გაკეთდება.",
           "en": "We define structure, scope and timeline, and agree on exactly what gets built."
         }
       },
@@ -294,17 +293,17 @@
           "en": "Launch"
         },
         "description": {
-          "ka": "ვტესტავთ, ვასწორებთ დეტალებს და პროდუქტს ვუშვებთ.",
+          "ka": "ვტესტავთ, ვხვეწთ დეტალებს და პროდუქტს ვუშვებთ.",
           "en": "We test, polish the details and ship."
         }
       },
       {
         "title": {
-          "ka": "შემდეგ",
-          "en": "What comes next"
+          "ka": "გაშვების შემდეგ",
+          "en": "After launch"
         },
         "description": {
-          "ka": "საჭიროების შემთხვევაში ვაგრძელებთ მხარდაჭერას, ცვლილებებსა და ახალ ფუნქციებს.",
+          "ka": "საჭიროების შემთხვევაში ვაგრძელებთ მხარდაჭერას, შეგვაქვს ცვლილებები და ვამატებთ ახალ ფუნქციებს.",
           "en": "If needed, we keep going with support, changes and new features."
         }
       }
@@ -328,19 +327,19 @@
           "en": "In progress"
         },
         "eyebrow": {
-          "ka": "ტურების გაყიდვის პლატფორმა სვანეთის მთის გიდებისთვის",
+          "ka": "ტურების დაჯავშნის პლატფორმა სვანეთის მთის გიდებისთვის",
           "en": "A tour-booking platform for Svaneti's mountain guides"
         },
         "description": {
-          "ka": "Svaneti Mountain Life სვანეთის სერტიფიცირებული მთის გიდების პლატფორმაა: სათხილამურო ტურინგი, ალპინიზმი, ლაშქრობა და ჯიპ-ტურები. ვქმნით საჯარო საიტს, დაჯავშნის სისტემას და ადმინისტრირების პანელს, საიდანაც ტურებსა და შეკვეთებს გუნდი თავად მართავს.",
+          "ka": "Svaneti Mountain Life სვანეთის სერტიფიცირებული მთის გიდების პლატფორმაა: სათხილამურო ტურინგი, ალპინიზმი, ლაშქრობა და ჯიპტურები. ვქმნით საჯარო საიტს, დაჯავშნის სისტემასა და ადმინ პანელს, საიდანაც გუნდი ტურებსა და შეკვეთებს თავად მართავს.",
           "en": "Svaneti Mountain Life is a platform for Svaneti's certified mountain guides: ski touring, mountaineering, hiking and jeep tours. We are building the public site, the booking system and an admin panel from which the team manages tours and orders themselves."
         },
         "challenge": {
-          "ka": "მთის გიდების პროდუქტი ემოციაა, მაგრამ დაჯავშნა უნდა იყოს მარტივი და გასაგები: თარიღი, მიმართულება, პირობები.",
+          "ka": "მთის გიდები ემოციას სთავაზობენ, დაჯავშნა კი მარტივი და გასაგები უნდა იყოს: თარიღი, მიმართულება, პირობები.",
           "en": "A mountain guide offers an experience, yet booking has to stay simple and clear: date, route, conditions."
         },
         "approach": {
-          "ka": "ვიზუალს მთა ატარებს, სტრუქტურა კი გზას უჩვენებს: ტურის არჩევა, დაჯავშნა და უკანა მხარეს მარტივი მართვა.",
+          "ka": "მთავარი აქცენტი მთის კადრებზეა, სტრუქტურა კი გზას აჩვენებს: ტურის არჩევა, დაჯავშნა და შეკვეთების მარტივი მართვა.",
           "en": "The mountains carry the visuals while the structure shows the way: choose a tour, book it, and manage everything simply behind the scenes."
         },
         "tags": [
@@ -366,15 +365,15 @@
           "en": "Greenart's new website"
         },
         "description": {
-          "ka": "Greenart ბიზნესებისთვის მცენარეების მოვლის სერვისებს გთავაზობთ. ჩვენ შევქმენით მარტივი, ვიზუალური ვებსაიტი, რომელიც სერვისებს გასაგებად აჩვენებს და პოტენციურ კლიენტს კომპანიასთან დაკავშირებას უადვილებს.",
+          "ka": "Greenart ბიზნესებს მცენარეების მოვლის სერვისებს სთავაზობს. შევქმენით მარტივი, ვიზუალური ვებსაიტი, რომელიც სერვისებს გასაგებად აჩვენებს და პოტენციურ კლიენტს კომპანიასთან დაკავშირებას უადვილებს.",
           "en": "Greenart offers plant-care services for businesses. We built a simple, visual website that presents the services clearly and makes it easy for potential clients to get in touch."
         },
         "challenge": {
-          "ka": "Greenart-ს ჰქონდა სერვისი, მაგრამ არ ჰქონდა ადგილი, სადაც პოტენციურ კლიენტს ერთ წუთში დაერწმუნებინა, რომ საქმეს კარგად აკეთებენ.",
+          "ka": "Greenart-ს სერვისი ჰქონდა, მაგრამ არ ჰქონდა სივრცე, სადაც პოტენციური კლიენტი ერთ წუთში დარწმუნდებოდა, რომ საქმეს კარგად აკეთებენ.",
           "en": "Greenart had the service, but no place where a potential client could be convinced in one minute that the work was done well."
         },
         "approach": {
-          "ka": "სტრუქტურა დავაწყვეთ არა კომპანიის გარშემო, არამედ კლიენტის კითხვების გარშემო — რას სთავაზობენ, რამდენი ღირს, როგორ დაუკავშირდე. ვიზუალს მივანდეთ ის, რასაც ტექსტი ვერ ეტევა.",
+          "ka": "საიტი კლიენტის კითხვების გარშემო ავაწყვეთ: რას სთავაზობენ, რა ღირს და როგორ დაუკავშირდეს. რასაც ტექსტი ვერ იტევს, ვიზუალს მივანდეთ.",
           "en": "We structured the site around the client's questions, not the company's org chart — what's offered, what it costs, how to get in touch. We let the visuals carry what text couldn't."
         },
         "tags": [
@@ -396,15 +395,15 @@
           "en": "Sales platform for a residential complex"
         },
         "description": {
-          "ka": "NCODE შატბერაშვილის, ვაკის პროექტისთვის შევქმენით ვებსაიტი, სადაც მომხმარებელს შეუძლია დაათვალიეროს შენობა, სართულები და ბინები, გაეცნოს ფასებსა და დაფინანსების პირობებს.",
+          "ka": "NCODE-ის საცხოვრებელი კომპლექსისთვის შატბერაშვილზე, ვაკეში, შევქმენით ვებსაიტი, სადაც მომხმარებელი ათვალიერებს შენობას, სართულებსა და ბინებს და ეცნობა ფასებსა და დაფინანსების პირობებს.",
           "en": "For NCODE's Shatberashvili project in Vake, we built a website where visitors can explore the building, floors and apartments, and review pricing and financing terms."
         },
         "challenge": {
-          "ka": "საცხოვრებელი კომპლექსის გაყიდვა ბევრ ინფორმაციას მოითხოვს — სართული, ფართობი, ფასი, დაფინანსება — ისე, რომ მომხმარებელი არ დაიბნეს.",
+          "ka": "საცხოვრებელი კომპლექსის გაყიდვისას ბევრი ინფორმაციაა საჩვენებელი: სართული, ფართობი, ფასი, დაფინანსება. მომხმარებელი კი არ უნდა დაიბნეს.",
           "en": "Selling a residential complex means surfacing a lot of information — floor, size, price, financing — without overwhelming the visitor."
         },
         "approach": {
-          "ka": "ავაწყეთ ინტერაქტიული ნავიგაცია შენობასა და ფართობებზე, სადაც მომხმარებელი თავად ირჩევს რა აინტერესებს — არა სქროლავს გრძელ სიაში, არამედ პირდაპირ პოულობს კონკრეტულ ბინას.",
+          "ka": "ავაწყვეთ შენობისა და ბინების ინტერაქტიული გეგმა: მომხმარებელს გრძელი სიის ჩამოსქროლვა აღარ სჭირდება და სასურველ ბინას პირდაპირ პოულობს.",
           "en": "We built interactive navigation across the building and units, letting visitors choose what interests them directly — instead of scrolling a long list, they find the specific apartment right away."
         },
         "tags": [
@@ -426,15 +425,15 @@
           "en": "Help that reaches a specific animal"
         },
         "description": {
-          "ka": "Rufus the Churchill არის ცხოველების დახმარების პლატფორმა. მომხმარებელს შეუძლია კონკრეტული ცხოველის არჩევა და მისი საკვებისა და მოვლის დაფინანსება.\n\nჩვენ შევქმენით პლატფორმის სტრუქტურა და donation flow ისე, რომ დახმარების პროცესი მარტივი და გასაგები ყოფილიყო.",
+          "ka": "Rufus the Churchill ცხოველების დახმარების პლატფორმაა. მომხმარებელი კონკრეტულ ცხოველს ირჩევს და მის საკვებსა და მოვლას აფინანსებს.\n\nპლატფორმის სტრუქტურა და შემოწირულობის პროცესი ისე ავაწყვეთ, რომ დახმარება მარტივი და გასაგები ყოფილიყო.",
           "en": "Rufus the Churchill is an animal-welfare platform. Visitors can choose a specific animal and fund its food and care.\n\nWe built the platform's structure and donation flow to make the process of helping simple and clear."
         },
         "challenge": {
-          "ka": "დონაციის პლატფორმებში ადვილია დაკარგო კონკრეტულობა — მომხმარებელს უნდა სცოდნოდა ზუსტად ვის ეხმარება, არა აბსტრაქტულ ფონდს.",
+          "ka": "შემოწირულობის პლატფორმებზე კონკრეტიკა ადვილად იკარგება. ადამიანმა ზუსტად უნდა იცოდეს, ვის ეხმარება: კონკრეტულ ცხოველს და არა აბსტრაქტულ ფონდს.",
           "en": "Donation platforms easily lose specificity — a visitor needs to know exactly who they're helping, not an abstract fund."
         },
         "approach": {
-          "ka": "დონაციის flow კონკრეტულ ცხოველზე ავაწყეთ, არა ზოგად გადახდის ფორმაზე — თითოეული ნაბიჯი აჩვენებს, ვისთვის მუშაობს დახმარება.",
+          "ka": "შემოწირულობის პროცესი ზოგადი გადახდის ფორმის ნაცვლად კონკრეტული ცხოველის გარშემო ავაწყვეთ. თითოეული ნაბიჯი აჩვენებს, ვის ხმარდება დახმარება.",
           "en": "We built the donation flow around a specific animal, not a generic payment form — every step shows who the help is actually for."
         },
         "tags": [
@@ -460,11 +459,11 @@
           "en": "For ABM, we built a corporate website that brings the organization's work, news, conferences and professional activity together in one place."
         },
         "challenge": {
-          "ka": "ABM-ს ჰქონდა ბევრი განცალკევებული აქტივობა — კონფერენციები, სიახლეები, პროფესიული პროგრამები — მაგრამ არცერთი ცენტრალური ადგილი, სადაც ეს ყველაფერი ერთად და გასაგებად ჩანდა.",
+          "ka": "ABM-ს ბევრი ცალკეული აქტივობა ჰქონდა: კონფერენციები, სიახლეები, პროფესიული პროგრამები. აკლდა ერთი სივრცე, სადაც ეს ყველაფერი ერთად და გასაგებად გამოჩნდებოდა.",
           "en": "ABM had a lot of separate activity — conferences, news, professional programs — but no central place where all of it came together clearly."
         },
         "approach": {
-          "ka": "კონტენტის ტიპები ერთ თანმიმდევრულ სტრუქტურაში დავალაგეთ, რომ ორგანიზაციის საქმიანობა დროთა განმავლობაში იზრდებოდეს დაბნეულობის გარეშე.",
+          "ka": "სხვადასხვა ტიპის მასალა ერთ თანმიმდევრულ სტრუქტურაში მოვაქციეთ, რომ საიტი ორგანიზაციასთან ერთად გაიზარდოს და მაინც გასაგები დარჩეს.",
           "en": "We organized the content types into one consistent structure, so the organization's activity could keep growing over time without becoming confusing."
         },
         "tags": [
@@ -482,7 +481,7 @@
           "mobile": "/projects/pmfinfo/mobile.webp"
         },
         "eyebrow": {
-          "ka": "ფონდის ვებსაიტი ხელოვნებისა და კულტურისთვის",
+          "ka": "ხელოვნებისა და კულტურის ფონდის ვებსაიტი",
           "en": "A foundation site for art and culture"
         },
         "description": {
@@ -490,11 +489,11 @@
           "en": "The Peter Moennig Foundation supports artists through programs, grants and initiatives. The site brings together exhibitions, open calls and the foundation's activity."
         },
         "challenge": {
-          "ka": "ფონდს სჭირდებოდა სივრცე, სადაც ხელოვანები Open Call-ებს იპოვიდნენ ისეთივე მარტივად, როგორც სტუმრები — გამოფენებს.",
+          "ka": "ფონდს სჭირდებოდა სივრცე, სადაც ხელოვანები Open Call-ებს ისევე მარტივად იპოვიდნენ, როგორც სტუმრები გამოფენებს.",
           "en": "The foundation needed a space where artists could find open calls as easily as visitors could find exhibitions."
         },
         "approach": {
-          "ka": "CMS ისე ავაწყეთ, რომ ფონდს თავად შეეძლოს ახალი გამოფენების, გრანტებისა და Open Call-ების დამატება — ჩვენზე დამოკიდებულების გარეშე.",
+          "ka": "საიტის მართვის სისტემა ისე ავაწყვეთ, რომ ფონდმა ახალი გამოფენები, გრანტები და Open Call-ები თავად დაამატოს, ჩვენი დახმარების გარეშე.",
           "en": "We built the CMS so the foundation can add new exhibitions, grants and open calls themselves — without depending on us."
         },
         "tags": [
@@ -512,19 +511,19 @@
           "mobile": "/projects/around-caucasus/mobile.webp"
         },
         "eyebrow": {
-          "ka": "კავკასიის აღმოჩენა ერთი საიტიდან",
+          "ka": "აღმოაჩინეთ კავკასია ერთი საიტიდან",
           "en": "Discover the Caucasus from one site"
         },
         "description": {
-          "ka": "Around Caucasus-ისთვის შევქმენით მრავალგვერდიანი ტურისტული ვებსაიტი, სადაც მომხმარებელს მარტივად შეუძლია სხვადასხვა ტიპის ტურის დათვალიერება — ლაშქრობებიდან და ველოტურებიდან კულინარიულ გამოცდილებებამდე.",
+          "ka": "Around Caucasus-ისთვის შევქმენით მრავალგვერდიანი ტურისტული ვებსაიტი, სადაც მომხმარებელი მარტივად ათვალიერებს სხვადასხვა ტიპის ტურს, ლაშქრობიდან და ველოტურიდან კულინარიულ გამოცდილებამდე.",
           "en": "For Around Caucasus, we built a multi-page tourism website where visitors can easily browse different kinds of tours — from hiking and biking to culinary experiences."
         },
         "challenge": {
-          "ka": "ტურისტული საიტები ხშირად ყველაფერს ერთ გვერდზე აგროვებენ — მომხმარებელს უჭირს იპოვოს ზუსტად ის ტური, რაც მას აინტერესებს.",
+          "ka": "ტურისტული საიტები ხშირად ყველაფერს ერთ გვერდზე აგროვებს და მომხმარებელს უჭირს, იპოვოს ზუსტად ის ტური, რომელიც აინტერესებს.",
           "en": "Tourism sites often dump everything onto one page — visitors struggle to find the specific kind of tour they actually want."
         },
         "approach": {
-          "ka": "ტურები კატეგორიების მიხედვით დავყავით (ლაშქრობა, ველოტური, კულინარია) და თითოეულს ცალკე სივრცე მივეცით — მომხმარებელი პირდაპირ თავის ინტერესამდე მიდის.",
+          "ka": "ტურები კატეგორიებად დავყავით (ლაშქრობა, ველოტური, კულინარია) და თითოეულს ცალკე სივრცე მივეცით, რომ მომხმარებელი სასურველ ტურამდე პირდაპირ მივიდეს.",
           "en": "We split tours by category (hiking, biking, culinary) and gave each its own space — visitors go straight to what interests them."
         },
         "tags": [
@@ -546,15 +545,15 @@
           "en": "The Georgian alphabet, as a personal object"
         },
         "description": {
-          "ka": "Asomtavari ქმნის ხელნაკეთ ნივთებს ქართული ანბანის მოტივებით. ჩვენ შევქმენით ონლაინ მაღაზია, სადაც მომხმარებელს შეუძლია პროდუქტების დათვალიერება, პერსონალიზაცია და შეკვეთა.",
+          "ka": "Asomtavari ქართული ანბანის მოტივებით ხელნაკეთ ნივთებს ქმნის. ჩვენ შევქმენით ონლაინ მაღაზია, სადაც მომხმარებელი პროდუქტებს ათვალიერებს, საკუთარ გემოვნებაზე არგებს და უკვეთს.",
           "en": "Asomtavari makes handcrafted pieces inspired by the Georgian alphabet. We built an online store where customers can browse, personalize and order products."
         },
         "challenge": {
-          "ka": "ხელნაკეთი, პერსონალიზებადი პროდუქტის გაყიდვა სტანდარტულ e-commerce ნიმუშში არ ეტევა — მომხმარებელს უნდა შეეძლოს პროდუქტის მორგება შეკვეთამდე.",
+          "ka": "ხელნაკეთი, პერსონალიზებული ნივთის გაყიდვა სტანდარტულ ონლაინ მაღაზიაში რთულია: მომხმარებელს შეკვეთამდე უნდა შეეძლოს მისი მორგება.",
           "en": "Selling a handcrafted, personalizable product doesn't fit a standard e-commerce template — customers need to be able to customize before ordering."
         },
         "approach": {
-          "ka": "WooCommerce-ზე პერსონალიზაციის ნაბიჯი პირდაპირ პროდუქტის გვერდზე ავაწყეთ, რომ მომხმარებელს კალათამდე მისვლისას უკვე ჰქონდეს ზუსტად ის, რაც უნდოდა.",
+          "ka": "პერსონალიზაციის ნაბიჯი WooCommerce-ში პირდაპირ პროდუქტის გვერდზე ჩავაშენეთ, რომ კალათაში უკვე ზუსტად ის ნივთი მოხვდეს, რომელიც მომხმარებელს სურს.",
           "en": "We built the personalization step into WooCommerce right on the product page, so by the time a customer reaches the cart, they already have exactly what they wanted."
         },
         "tags": [
@@ -576,19 +575,19 @@
           "mobile": "/projects/blades/mobile.webp"
         },
         "eyebrow": {
-          "ka": "ონლაინ მაღაზია სპეციალიზებული პროდუქტებისთვის",
+          "ka": "სპეციალიზებული პროდუქციის ონლაინ მაღაზია",
           "en": "An online store for specialized products"
         },
         "description": {
-          "ka": "Blades.GE-სთვის შევქმენით სრულფასოვანი e-commerce გამოცდილება პროდუქტების კატალოგით, ფასდაკლებებით, კალათითა და შეკვეთის პროცესით.",
+          "ka": "Blades.GE-სთვის შევქმენით სრულფასოვანი ონლაინ მაღაზია პროდუქტების კატალოგით, ფასდაკლებებით, კალათითა და შეკვეთის გაფორმებით.",
           "en": "For Blades.GE, we built a full e-commerce experience with a product catalog, sales, cart and checkout flow."
         },
         "challenge": {
-          "ka": "სპეციალიზებულ პროდუქტებს (დანები) სჭირდება კატალოგი, რომელიც ტექნიკურ დეტალებს ისე აჩვენებს, რომ არ დაღალოს მომხმარებელი.",
+          "ka": "დანების კატალოგმა ტექნიკური დეტალები ისე უნდა აჩვენოს, რომ მყიდველი არ დაიღალოს.",
           "en": "Specialized products (knives) need a catalog that surfaces technical detail without overwhelming the shopper."
         },
         "approach": {
-          "ka": "სრული e-commerce ნაკადი ავაწყეთ ნულიდან — კატალოგი, ფასდაკლებები, კალათა და checkout — WooCommerce-ის საფუძველზე, მაგრამ პროდუქტის სპეციფიკაზე მორგებული.",
+          "ka": "შეკვეთის მთელი გზა, კატალოგიდან გაფორმებამდე, ნულიდან ავაწყვეთ. საფუძველი WooCommerce-ია, გადაწყვეტა კი პროდუქციის სპეციფიკაზეა მორგებული.",
           "en": "We built the full e-commerce flow from the ground up — catalog, sales, cart and checkout — on WooCommerce, but tailored to the specifics of the product."
         },
         "tags": [
@@ -614,7 +613,7 @@
       "en": "Have an idea or a project?"
     },
     "body": {
-      "ka": "მოგვწერეთ რამდენიმე სიტყვით, რას გეგმავთ. პირველი კონსულტაცია უფასოა, ვალდებულების გარეშე.",
+      "ka": "მოგვწერეთ რამდენიმე სიტყვით, რას გეგმავთ. პირველი კონსულტაცია უფასოა და არაფერს გავალდებულებთ.",
       "en": "Tell us in a few words what you are planning. The first consultation is free, with no obligation."
     },
     "ctaLabel": {
@@ -629,8 +628,8 @@
     "phone": "+995 571 77 99 31",
     "whatsapp": "https://wa.me/995571779931",
     "location": {
-      "ka": "თბილისი, საქართველო",
-      "en": "Tbilisi, Georgia"
+      "ka": "საქართველო",
+      "en": "Georgia"
     },
     "links": [
       {
@@ -660,7 +659,7 @@
         "en": "What are you planning?"
       },
       "messagePlaceholder": {
-        "ka": "მოგვიყევით მოკლედ პროექტის შესახებ...",
+        "ka": "მოკლედ მოგვიყევით პროექტის შესახებ...",
         "en": "Tell us briefly about the project..."
       },
       "typeLabel": {
@@ -678,21 +677,21 @@
         {
           "value": "webapp",
           "label": {
-            "ka": "Web აპლიკაცია",
+            "ka": "ვებაპლიკაცია",
             "en": "Web App"
           }
         },
         {
           "value": "mobile",
           "label": {
-            "ka": "მობაილ აპლიკაცია",
+            "ka": "მობილური აპლიკაცია",
             "en": "Mobile App"
           }
         },
         {
           "value": "desktop",
           "label": {
-            "ka": "დესკტოპ პროგრამა",
+            "ka": "კომპიუტერის პროგრამა",
             "en": "Desktop Software"
           }
         },
@@ -723,7 +722,7 @@
         "en": "Estimated budget (optional)"
       },
       "budgetPlaceholder": {
-        "ka": "თუ წინასწარ განსაზღვრული გაქვთ",
+        "ka": "თუ უკვე განსაზღვრული გაქვთ",
         "en": "If you have one in mind"
       },
       "timelineLabel": {
@@ -742,8 +741,8 @@
   },
   "footer": {
     "tagline": {
-      "ka": "ვებ სტუდია თბილისიდან.",
-      "en": "Web studio based in Tbilisi."
+      "ka": "ვებსაიტები, ონლაინ მაღაზიები და აპლიკაციები.",
+      "en": "Websites, online stores and applications."
     },
     "text": {
       "ka": "ყველა უფლება დაცულია.",
@@ -766,17 +765,17 @@
           "en": "Design that serves the business"
         },
         "description": {
-          "ka": "ლამაზი საკმარისი არ არის. ყოველი ბლოკი იმისთვის არსებობს, რომ ვიზიტორმა გაიგოს, დაგიჯეროს და დაგიკავშირდეს.",
+          "ka": "მხოლოდ სილამაზე საკმარისი არ არის. ყოველი ბლოკი იმისთვის არსებობს, რომ ვიზიტორმა გაიგოს, რას სთავაზობთ, გენდოთ და დაგიკავშირდეთ.",
           "en": "Looking good is not enough. Every block exists so that a visitor understands, trusts you and gets in touch."
         }
       },
       {
         "title": {
-          "ka": "ქართულად კარგად აწყობილი",
+          "ka": "ქართულ ენაზე მორგებული",
           "en": "Built properly for Georgian"
         },
         "description": {
-          "ka": "ქართული შრიფტები, ტექსტის რიტმი და ორენოვანი სტრუქტურა თავიდანვე გათვალისწინებულია და არა ბოლოს მიმაგრებული.",
+          "ka": "ქართული შრიფტები, ტექსტის რიტმი და ორენოვანი სტრუქტურა თავიდანვეა გათვალისწინებული და არა ბოლოს დამატებული.",
           "en": "Georgian typography, text rhythm and a bilingual structure are planned from day one, not bolted on at the end."
         }
       },
@@ -786,17 +785,17 @@
           "en": "Direct communication"
         },
         "description": {
-          "ka": "პროგრესს ხედავთ დასაწყისიდან გაშვებამდე და ყოველთვის იცით, პროექტი რა ეტაპზეა.",
+          "ka": "პროგრესს დასაწყისიდან გაშვებამდე ხედავთ და ყოველთვის იცით, რა ეტაპზეა პროექტი.",
           "en": "You see progress from the first sketch to launch and always know where the project stands."
         }
       },
       {
         "title": {
-          "ka": "გაშვების შემდეგაც გვერდით",
+          "ka": "თქვენ გვერდით გაშვების შემდეგაც",
           "en": "Still there after launch"
         },
         "description": {
-          "ka": "მხარდაჭერა, ცვლილებები და ახალი ფუნქციები: როცა ბიზნესი იზრდება, საიტიც მასთან ერთად იზრდება.",
+          "ka": "მხარდაჭერა, ცვლილებები და ახალი ფუნქციები: თქვენს ბიზნესთან ერთად საიტიც იზრდება.",
           "en": "Support, changes and new features: as your business grows, your site grows with it."
         }
       }
@@ -818,7 +817,7 @@
           "en": "How much does a website cost?"
         },
         "a": {
-          "ka": "ფასი დამოკიდებულია საიტის ტიპზე, სირთულეზე და დიზაინის მოცულობაზე, ამიტომ თითოეულ პროექტს ინდივიდუალურად ვაფასებთ. მოგვწერეთ, რა გჭირდებათ, და პირველი კონსულტაცია უფასოა, ვალდებულების გარეშე.",
+          "ka": "ფასი საიტის ტიპზე, სირთულესა და დიზაინის მოცულობაზეა დამოკიდებული, ამიტომ ინდივიდუალურ პროექტებს ცალ-ცალკე ვაფასებთ. მზა დიზაინების ფასებს „მზა საიტების“ გვერდზე ნახავთ. პირველი კონსულტაცია უფასოა და არაფერს გავალდებულებთ.",
           "en": "The price depends on the type of site, its complexity and the amount of design, so we quote each project individually. Tell us what you need; the first consultation is free and carries no obligation."
         }
       },
@@ -828,7 +827,7 @@
           "en": "How long does a site take?"
         },
         "a": {
-          "ka": "მცირე ვებსაიტი ჩვეულებრივ რამდენიმე კვირას ითხოვს, ონლაინ მაღაზია ან პლატფორმა უფრო მეტს. ზუსტ ვადას პროექტის მოცულობის გარკვევის შემდეგ ვასახელებთ.",
+          "ka": "მცირე ვებსაიტს ჩვეულებრივ რამდენიმე კვირა სჭირდება, ონლაინ მაღაზიას ან პლატფორმას კი მეტი. ზუსტ ვადას პროექტის მოცულობის დაზუსტების შემდეგ გეტყვით.",
           "en": "A small website usually takes a few weeks; an online store or a platform takes longer. We give an exact timeline once the scope is clear."
         }
       },
@@ -838,17 +837,17 @@
           "en": "What do I need to get started?"
         },
         "a": {
-          "ka": "საკმარისია იდეა და მოკლე აღწერა, რისი მიღწევა გსურთ. ლოგო, ტექსტები და ფოტოები თუ გაქვთ, კარგი; თუ არა, გირჩევთ, როგორ მოვამზადოთ.",
+          "ka": "საკმარისია იდეა და მოკლე აღწერა, რისი მიღწევა გსურთ. თუ ლოგო, ტექსტები და ფოტოები უკვე გაქვთ, კარგია. თუ არა, გირჩევთ, როგორ მოამზადოთ.",
           "en": "An idea and a short description of what you want to achieve is enough. If you have a logo, copy and photos, great; if not, we will advise how to prepare them."
         }
       },
       {
         "q": {
-          "ka": "შევძლებ თავად შევცვალო საიტის შინაარსი?",
+          "ka": "შევძლებ საიტის შინაარსის თავად შეცვლას?",
           "en": "Can I edit the content myself?"
         },
         "a": {
-          "ka": "დიახ. საიტს ვაწყობთ ისე, რომ ტექსტები, ფოტოები, პროდუქტები ან სიახლეები თავად დაამატოთ, საჭიროების შემთხვევაში ადმინისტრირების პანელით.",
+          "ka": "დიახ. საიტს ისე ვაწყობთ, რომ ტექსტები, ფოტოები, პროდუქტები და სიახლეები თავად დაამატოთ, საჭიროების შემთხვევაში ადმინ პანელიდან.",
           "en": "Yes. We build the site so you can add texts, photos, products or news yourself, using an admin panel where it makes sense."
         }
       },
@@ -858,27 +857,27 @@
           "en": "Will you support the site after launch?"
         },
         "a": {
-          "ka": "დიახ. შეგვიძლია საიტის მხარდაჭერა, ახალი ფუნქციების დამატება და გაუმჯობესება, როცა ბიზნესი იზრდება.",
+          "ka": "დიახ. შეგვიძლია, ვიზრუნოთ საიტის გამართულ მუშაობაზე, დავამატოთ ახალი ფუნქციები და გავაუმჯობესოთ ის თქვენი ბიზნესის ზრდასთან ერთად.",
           "en": "Yes. We can maintain the site, add new features and improve it as your business grows."
         }
       },
       {
         "q": {
-          "ka": "სოციალური ქსელები, რეკლამა და საიტი ერთად უნდა შევუკვეთო?",
+          "ka": "აუცილებელია სოციალური ქსელების, რეკლამისა და საიტის ერთად შეკვეთა?",
           "en": "Do I have to order social media, ads and a website together?"
         },
         "a": {
-          "ka": "არა, როგორც გირჩევნიათ: ცალ-ცალკე ან ერთად. შეგვიძლია სოციალური ქსელებით დავიწყოთ და საიტი მაშინ დავამატოთ, როცა დაგჭირდებათ. გაყიდვების რაოდენობას წინასწარ ვერ დაგპირდებით, სამაგიეროდ, ნახავთ, რა დაიხარჯა და რამდენი ადამიანი გამოგეხმაურათ.",
+          "ka": "არა, როგორც გირჩევნიათ: ცალ-ცალკე ან ერთად. შეგვიძლია, სოციალური ქსელებით დავიწყოთ და საიტი მაშინ დავამატოთ, როცა დაგჭირდებათ. გაყიდვების რაოდენობას წინასწარ ვერ დაგპირდებით, სამაგიეროდ, ნახავთ, რა დაიხარჯა და რამდენი ადამიანი დაგიკავშირდათ.",
           "en": "No, it is up to you: separately or together. We can start with social media and add the website when you need it. We cannot promise a number of sales in advance, but you will see what was spent and how many people responded."
         }
       },
       {
         "q": {
-          "ka": "მუშაობთ ქართულ და ინგლისურ ენაზე?",
+          "ka": "აკეთებთ ქართულ და ინგლისურ საიტებს?",
           "en": "Do you build Georgian and English sites?"
         },
         "a": {
-          "ka": "დიახ, ორენოვან საიტებსაც ვაკეთებთ. თითოეული ენა ცალკე, საძიებო სისტემებისთვის გასაგები გვერდია.",
+          "ka": "დიახ, ორენოვან საიტებსაც ვქმნით. თითოეულ ენას საკუთარი გვერდი აქვს, რომელსაც საძიებო სისტემები ცალკე კითხულობს.",
           "en": "Yes, including bilingual sites. Each language is its own page that search engines can read."
         }
       }

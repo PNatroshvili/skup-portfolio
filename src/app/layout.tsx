@@ -56,7 +56,6 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
     },
     address: {
       "@type": "PostalAddress",
-      addressLocality: "Tbilisi",
       addressCountry: "GE",
     },
     knowsAbout: siteContent.meta.keywords.ka,
