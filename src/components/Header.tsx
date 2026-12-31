@@ -36,16 +36,18 @@ export default function Header({ home = true }: { home?: boolean }) {
     <header
       className={`sticky top-0 z-50 transition-colors duration-300 ${
         scrolled
-          ? "border-b border-line bg-bg/85 backdrop-blur-xl"
+          ? `border-b border-line backdrop-blur-xl ${home ? "bg-bg/85" : "bg-bg/95"}`
           : "border-b border-transparent"
       }`}
     >
-      <div className="mx-auto flex max-w-6xl items-center justify-between px-6 py-5">
+      <div
+        className={`mx-auto flex items-center justify-between px-6 py-5 ${home ? "max-w-6xl" : "max-w-[84rem]"}`}
+      >
         <a href={home ? "#top" : root} aria-label={nav.brand}>
           <Logo />
         </a>
 
-        <nav className="hidden items-center gap-9 md:flex">
+        <nav className="hidden items-center gap-9 lg:flex">
           {items.map((item) => (
             <a
               key={item.key}
@@ -76,7 +78,7 @@ export default function Header({ home = true }: { home?: boolean }) {
           </a>
 
           <button
-            className="-mr-1 p-1.5 text-muted transition-colors hover:text-fg md:hidden"
+            className="-mr-1 p-1.5 text-muted transition-colors hover:text-fg lg:hidden"
             onClick={() => setOpen((v) => !v)}
             aria-label="Toggle menu"
             aria-expanded={open}
@@ -103,7 +105,7 @@ export default function Header({ home = true }: { home?: boolean }) {
       </div>
 
       <div
-        className={`grid overflow-hidden border-t border-line bg-bg/95 backdrop-blur-xl transition-[grid-template-rows] duration-300 md:hidden ${
+        className={`grid overflow-hidden border-t border-line bg-bg/95 backdrop-blur-xl transition-[grid-template-rows] duration-300 lg:hidden ${
           open ? "grid-rows-[1fr]" : "grid-rows-[0fr] border-t-transparent"
         }`}
       >

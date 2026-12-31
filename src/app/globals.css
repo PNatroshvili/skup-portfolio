@@ -45,6 +45,15 @@ body:has(.light-page),
   --button: #111111;
 }
 
+.light-page ::selection {
+  color: #ffffff;
+}
+
+/* A focused button or field keeps its own round shape here. */
+.light-page :focus-visible {
+  border-radius: revert-layer;
+}
+
 @theme inline {
   --color-bg: var(--bg);
   --color-surface: var(--surface);
@@ -476,6 +485,35 @@ h1,h2,h3,h4,.heading h1,.np-top h1,.detail-title-row h1,.request-top h1,.request
 
 .marquee:hover .marquee-track {
   animation-play-state: paused;
+}
+
+/* The premium mark on the templates page: the only gold there. */
+.premium-mark {
+  background: linear-gradient(135deg, #ffe58f 0%, #ffcb3d 55%, #f7b21b 100%);
+  color: #3a2700;
+  box-shadow:
+    inset 0 1px 0 rgba(255, 255, 255, 0.65),
+    0 1px 2px rgba(140, 95, 0, 0.25);
+}
+
+/* Screenshots drifting past in the head of the templates page. The list is
+   there twice, so half of the way is one full round. */
+@keyframes drift-y {
+  to { translate: 0 -50%; }
+}
+@keyframes drift-x {
+  to { translate: -50% 0; }
+}
+.drift-up { animation: drift-y 60s linear infinite; }
+.drift-down { animation: drift-y 60s linear infinite reverse; }
+.drift-left { animation: drift-x 50s linear infinite; }
+
+@media (prefers-reduced-motion: reduce) {
+  .drift-up,
+  .drift-down,
+  .drift-left {
+    animation: none;
+  }
 }
 
 /* FAQ accordion (native <details>). */

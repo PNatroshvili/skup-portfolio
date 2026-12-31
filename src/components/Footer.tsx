@@ -26,7 +26,7 @@ export default function Footer({ home = true }: { home?: boolean }) {
 
   return (
     <footer className="border-t border-line px-6 py-16">
-      <div className="mx-auto max-w-6xl">
+      <div className={`mx-auto ${home ? "max-w-6xl" : "max-w-[81rem]"}`}>
         <div className="grid gap-10 sm:grid-cols-[1fr_auto_auto] sm:gap-16">
           <div>
             <Logo />
