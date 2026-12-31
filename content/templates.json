@@ -5,21 +5,7 @@
   {
    "slug": "ostati",
    "base": "ostati",
-   "style": "ეფექტური დიზაინი",
-   "category": "saxli",
-   "title": "სახლის ოსტატის საიტი",
-   "price": 100,
-   "package": "ერთგვერდიანი საიტი",
-   "includes": [
-    "ერთი გვერდი: სერვისები ფასებით, ფოტოები, რუკა",
-    "ჩაწერის ან მოთხოვნის ფორმა, ზარის ღილაკი",
-    "ადმინ პანელი"
-   ]
-  },
-  {
-   "slug": "ostati-standarti",
-   "base": "ostati",
-   "style": "სტანდარტული დიზაინი",
+   "style": "",
    "category": "saxli",
    "title": "სახლის ოსტატის საიტი",
    "price": 100,
@@ -33,21 +19,7 @@
   {
    "slug": "gadazidva",
    "base": "gadazidva",
-   "style": "ეფექტური დიზაინი",
-   "category": "avto",
-   "title": "გადაზიდვის საიტი",
-   "price": 100,
-   "package": "ერთგვერდიანი საიტი",
-   "includes": [
-    "ერთი გვერდი: სერვისები ფასებით, ფოტოები, რუკა",
-    "ჩაწერის ან მოთხოვნის ფორმა, ზარის ღილაკი",
-    "ადმინ პანელი"
-   ]
-  },
-  {
-   "slug": "gadazidva-standarti",
-   "base": "gadazidva",
-   "style": "სტანდარტული დიზაინი",
+   "style": "",
    "category": "avto",
    "title": "გადაზიდვის საიტი",
    "price": 100,
@@ -61,21 +33,7 @@
   {
    "slug": "silamaze",
    "base": "silamaze",
-   "style": "ეფექტური დიზაინი",
-   "category": "silamaze",
-   "title": "სილამაზის სტუდიის საიტი",
-   "price": 100,
-   "package": "ერთგვერდიანი საიტი",
-   "includes": [
-    "ერთი გვერდი: სერვისები ფასებით, ფოტოები, რუკა",
-    "ჩაწერის ან მოთხოვნის ფორმა, ზარის ღილაკი",
-    "ადმინ პანელი"
-   ]
-  },
-  {
-   "slug": "silamaze-standarti",
-   "base": "silamaze",
-   "style": "სტანდარტული დიზაინი",
+   "style": "",
    "category": "silamaze",
    "title": "სილამაზის სტუდიის საიტი",
    "price": 100,
@@ -89,21 +47,7 @@
   {
    "slug": "konsultacia",
    "base": "konsultacia",
-   "style": "ეფექტური დიზაინი",
-   "category": "codna",
-   "title": "კონსულტანტის საიტი",
-   "price": 100,
-   "package": "ერთგვერდიანი საიტი",
-   "includes": [
-    "ერთი გვერდი: სერვისები ფასებით, ფოტოები, რუკა",
-    "ჩაწერის ან მოთხოვნის ფორმა, ზარის ღილაკი",
-    "ადმინ პანელი"
-   ]
-  },
-  {
-   "slug": "konsultacia-standarti",
-   "base": "konsultacia",
-   "style": "სტანდარტული დიზაინი",
+   "style": "",
    "category": "codna",
    "title": "კონსულტანტის საიტი",
    "price": 100,
@@ -117,21 +61,7 @@
   {
    "slug": "ganatleba",
    "base": "ganatleba",
-   "style": "ეფექტური დიზაინი",
-   "category": "codna",
-   "title": "რეპეტიტორის საიტი",
-   "price": 100,
-   "package": "ერთგვერდიანი საიტი",
-   "includes": [
-    "ერთი გვერდი: სერვისები ფასებით, ფოტოები, რუკა",
-    "ჩაწერის ან მოთხოვნის ფორმა, ზარის ღილაკი",
-    "ადმინ პანელი"
-   ]
-  },
-  {
-   "slug": "ganatleba-standarti",
-   "base": "ganatleba",
-   "style": "სტანდარტული დიზაინი",
+   "style": "",
    "category": "codna",
    "title": "რეპეტიტორის საიტი",
    "price": 100,
@@ -145,21 +75,7 @@
   {
    "slug": "fitnesi",
    "base": "fitnesi",
-   "style": "ეფექტური დიზაინი",
-   "category": "silamaze",
-   "title": "ფიტნესის საიტი",
-   "price": 100,
-   "package": "ერთგვერდიანი საიტი",
-   "includes": [
-    "ერთი გვერდი: სერვისები ფასებით, ფოტოები, რუკა",
-    "ჩაწერის ან მოთხოვნის ფორმა, ზარის ღილაკი",
-    "ადმინ პანელი"
-   ]
-  },
-  {
-   "slug": "fitnesi-standarti",
-   "base": "fitnesi",
-   "style": "სტანდარტული დიზაინი",
+   "style": "",
    "category": "silamaze",
    "title": "ფიტნესის საიტი",
    "price": 100,
@@ -173,21 +89,7 @@
   {
    "slug": "turistuli",
    "base": "turistuli",
-   "style": "ეფექტური დიზაინი",
-   "category": "turizmi",
-   "title": "ტურისტული კომპანიის საიტი",
-   "price": 100,
-   "package": "მრავალგვერდიანი საიტი",
-   "includes": [
-    "რამდენიმე გვერდი და სიახლეები",
-    "ქართული და ინგლისური",
-    "ადმინ პანელი"
-   ]
-  },
-  {
-   "slug": "turistuli-standarti",
-   "base": "turistuli",
-   "style": "სტანდარტული დიზაინი",
+   "style": "",
    "category": "turizmi",
    "title": "ტურისტული კომპანიის საიტი",
    "price": 100,
@@ -201,21 +103,7 @@
   {
    "slug": "akademia",
    "base": "akademia",
-   "style": "ეფექტური დიზაინი",
-   "category": "codna",
-   "title": "აკადემიის საიტი",
-   "price": 100,
-   "package": "მრავალგვერდიანი საიტი",
-   "includes": [
-    "რამდენიმე გვერდი და სიახლეები",
-    "ქართული და ინგლისური",
-    "ადმინ პანელი"
-   ]
-  },
-  {
-   "slug": "akademia-standarti",
-   "base": "akademia",
-   "style": "სტანდარტული დიზაინი",
+   "style": "",
    "category": "codna",
    "title": "აკადემიის საიტი",
    "price": 100,
@@ -675,20 +563,6 @@
    ]
   },
   {
-   "slug": "klinika-standarti",
-   "base": "klinika",
-   "style": "სტანდარტული დიზაინი",
-   "category": "janmrteloba",
-   "title": "კლინიკის საიტი",
-   "price": 100,
-   "package": "მრავალგვერდიანი საიტი",
-   "includes": [
-    "რამდენიმე გვერდი და სიახლეები",
-    "ქართული და ინგლისური",
-    "ადმინ პანელი"
-   ]
-  },
-  {
    "slug": "kompania-interaqtiuli",
    "base": "kompania",
    "style": "ინტერაქტიული დიზაინი",
@@ -706,20 +580,6 @@
    "slug": "kompania",
    "base": "kompania",
    "style": "ეფექტური დიზაინი",
-   "category": "saxli",
-   "title": "კომპანიის საიტი",
-   "price": 100,
-   "package": "მრავალგვერდიანი საიტი",
-   "includes": [
-    "რამდენიმე გვერდი და სიახლეები",
-    "ქართული და ინგლისური",
-    "ადმინ პანელი"
-   ]
-  },
-  {
-   "slug": "kompania-standarti",
-   "base": "kompania",
-   "style": "სტანდარტული დიზაინი",
    "category": "saxli",
    "title": "კომპანიის საიტი",
    "price": 100,
@@ -759,20 +619,6 @@
    ]
   },
   {
-   "slug": "sastumro-standarti",
-   "base": "sastumro",
-   "style": "სტანდარტული დიზაინი",
-   "category": "turizmi",
-   "title": "სასტუმროს საიტი",
-   "price": 100,
-   "package": "მრავალგვერდიანი საიტი",
-   "includes": [
-    "რამდენიმე გვერდი და სიახლეები",
-    "ქართული და ინგლისური",
-    "ადმინ პანელი"
-   ]
-  },
-  {
    "slug": "avtoservisi-interaqtiuli",
    "base": "avtoservisi",
    "style": "ინტერაქტიული დიზაინი",
@@ -791,20 +637,6 @@
    "slug": "avtoservisi",
    "base": "avtoservisi",
    "style": "ეფექტური დიზაინი",
-   "category": "avto",
-   "title": "ავტოსერვისის საიტი",
-   "price": 100,
-   "package": "ერთგვერდიანი საიტი",
-   "includes": [
-    "ერთი გვერდი: სერვისები ფასებით, ფოტოები, რუკა",
-    "ჩაწერის ან მოთხოვნის ფორმა, ზარის ღილაკი",
-    "ადმინ პანელი"
-   ]
-  },
-  {
-   "slug": "avtoservisi-standarti",
-   "base": "avtoservisi",
-   "style": "სტანდარტული დიზაინი",
    "category": "avto",
    "title": "ავტოსერვისის საიტი",
    "price": 100,
@@ -963,20 +795,6 @@
    "slug": "iuristi",
    "base": "iuristi",
    "style": "ეფექტური დიზაინი",
-   "category": "codna",
-   "title": "იურიდიული კომპანიის საიტი",
-   "price": 100,
-   "package": "მრავალგვერდიანი საიტი",
-   "includes": [
-    "რამდენიმე გვერდი და სიახლეები",
-    "ქართული და ინგლისური",
-    "ადმინ პანელი"
-   ]
-  },
-  {
-   "slug": "iuristi-standarti",
-   "base": "iuristi",
-   "style": "სტანდარტული დიზაინი",
    "category": "codna",
    "title": "იურიდიული კომპანიის საიტი",
    "price": 100,
