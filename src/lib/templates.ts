@@ -66,6 +66,12 @@ const isTemplate = (t: Partial<SiteTemplate> | null) =>
   typeof t.price === "number" &&
   Array.isArray(t.includes);
 
+/**
+ * Taken off the page on 31 December 2026, before the bot's list drops them.
+ * Clear this once it has: a new design may come back under the same name.
+ */
+const RETIRED = new Set(["tansacmeli", "saxli", "teqnika", "kosmetika", "aftiaqi", "aqsesuarebi"]);
+
 /** The published list, or null if it isn't there or isn't what we expect. */
 export async function loadList(signal: AbortSignal): Promise<TemplateList | null> {
   try {
@@ -78,7 +84,8 @@ export async function loadList(signal: AbortSignal): Promise<TemplateList | null
       Array.isArray(list.templates) &&
       list.templates.length > 0 &&
       list.templates.every(isTemplate);
-    return complete ? list : null;
+    if (!complete) return null;
+    return { ...list, templates: list.templates.filter((t) => !RETIRED.has(t.slug)) };
   } catch {
     return null;
   }
