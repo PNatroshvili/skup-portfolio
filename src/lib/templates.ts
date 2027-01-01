@@ -37,7 +37,8 @@ export const CATEGORIES: Record<string, string> = {
   codna: "სწავლება და კონსულტაცია",
   magazia: "ონლაინ მაღაზია",
   xeloba: "ფოტო და ხელნაკეთი",
-  qvelmoqmedeba: "ქველმოქმედება",
+  // The one site here became a pet shop with a vet; the list still uses the old key.
+  qvelmoqmedeba: "ცხოველები",
   sxva: "სხვა",
 };
 

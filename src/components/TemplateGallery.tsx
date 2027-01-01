@@ -515,8 +515,7 @@ export default function TemplateGallery() {
               </div>
               {value === PREMIUM && (
                 <p className="mt-2.5 max-w-xl text-[14px] leading-relaxed text-muted">
-                  საიტები, სადაც სტუმარი თავად ირჩევს და აწყობს: ბინას გეგმაზე, მწვანე კუთხეს, მთის
-                  ტურს.
+                  ყველაზე სრული საიტები: სტუმარი თავად ეძებს, ითვლის, ჯავშნის და უკვეთს.
                 </p>
               )}
               <div className={`mt-7 grid gap-x-5 sm:grid-cols-2 ${value === PREMIUM ? "" : "xl:grid-cols-3"}`}>
